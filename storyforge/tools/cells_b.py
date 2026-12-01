@@ -2,8 +2,8 @@ from cells_a import CELLS, md, code
 
 md(r'''
 # Del A · Billeder
-## 6. Pas 1: baggrunde i filmkvalitet (FLUX)
-Laver alle baggrunde først (ca. 40-70 sek. stk. på T4), uden mennesker. Falder FLUX ud, bruges SDXL automatisk.
+## 6. Pas 1: baggrunde i filmkvalitet
+Laver alle baggrunde først (ca. 25-40 sek. stk. med SDXL på T4), uden mennesker.
 ''')
 code(r'''
 import torch, gc, csv, datetime, time, glob
@@ -50,7 +50,7 @@ if todo:
                          max_sequence_length=256, generator=g).images[0]
         else:
             img = bgpipe(bg_prompt(s), negative_prompt=BG_NEGATIVE, width=GEN_W, height=GEN_H,
-                         num_inference_steps=30, guidance_scale=6.0, generator=g).images[0]
+                         num_inference_steps=35, guidance_scale=6.5, generator=g).images[0]
         img.resize((OUT_W, OUT_H), Image.LANCZOS).save(f"{WORK}/bg/VID01_S{s:02d}_v{v}.png")
         with open(f"{WORK}/bg/licenses.csv", "a") as f:
             f.write(f"VID01_S{s:02d}_v{v}.png,{lic}\n")

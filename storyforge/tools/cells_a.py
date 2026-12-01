@@ -10,12 +10,14 @@ md(r'''
 - **Faste figurer**: Du vælger én "modelark"-variant af hver figur (fortælleren, kokken, lægen ...). Alle senere billeder bruger den som reference (IP-Adapter).
 - **Synk med din stemme**: Del B lytter til din indtaling (Whisper), finder ud af hvornår du siger hvad, og skifter billede præcis dér. Til sidst klippes videoen sammen med store undertekster, ord for ord.
 
+**Hvis Colab skriver "Sessionen gik ned" eller en celle siger `NameError`:** Colab har glemt opsætningen. Klik i den celle, du var nået til, og vælg menuen **Kørselstid → Kør før**. Så køres alle celler over den igen, og bagefter kører du din celle.
+
 **Før du starter**
 1. **Runtime → Change runtime type → T4 GPU → Save**.
 2. Læg din indtaling (wav, mp3 eller m4a) i Drive-mappen `Storyforge/VID01/audio/`.
 3. Kør cellerne oppefra. Billeder, der allerede findes i Drive, springes over, så du kan bare køre igen, hvis Colab lukker.
 
-**Model-opsætning:** Baggrunde laves med FLUX.1 schnell (bedst til lys, skygger og refleksioner), figurer med SDXL + IP-Adapter, og til sidst en VFX-pas (rim-light, light-wrap, bloom, kontaktskygger, farvegradering, filmkorn), så figurerne sidder i scenens lys.
+**Model-opsætning:** Baggrunde laves med SDXL på gratis Colab (FLUX.1 schnell, hvis du har Colab Pro med Høj RAM), figurer med SDXL + IP-Adapter, og til sidst en VFX-pas (rim-light, light-wrap, bloom, kontaktskygger, farvegradering, filmkorn), så figurerne sidder i scenens lys.
 
 **Modeller og licenser (alle tilladt til kommerciel brug, logges i `prompt_log.csv`)**
 FLUX.1 schnell (Apache-2.0) · SDXL base 1.0 (CreativeML Open RAIL++-M) · IP-Adapter Plus SDXL (Apache-2.0) · rembg isnet (MIT/Apache-2.0) · faster-whisper large-v3 (MIT) · paraphrase-multilingual-mpnet (Apache-2.0).
@@ -23,7 +25,7 @@ FLUX.1 schnell (Apache-2.0) · SDXL base 1.0 (CreativeML Open RAIL++-M) · IP-Ad
 
 md("## 1. Installér værktøjer (ca. 2-3 min)")
 code(r'''
-!pip -q install -U diffusers transformers accelerate bitsandbytes sentencepiece protobuf "rembg[cpu]" faster-whisper sentence-transformers
+!pip -q install diffusers bitsandbytes sentencepiece "rembg[cpu]" faster-whisper sentence-transformers   # uden -U: så genstarter Colab ikke
 !apt-get -qq install -y ffmpeg fonts-dejavu-core > /dev/null
 import torch
 print("GPU:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "INGEN GPU - vælg T4 under Runtime")
@@ -60,7 +62,7 @@ if FORMAT == "9:16":
 else:
     GEN_W, GEN_H, OUT_W, OUT_H = 1344, 768, 1920, 1080
 
-BG_MODEL = "flux"       # "flux" (bedst, kræver HF-login, se 3b) eller "sdxl" (uden login)
+BG_MODEL = "sdxl"       # "sdxl" virker på gratis Colab. "flux" er flottere, men kræver Colab Pro med "Høj RAM" (ellers går sessionen ned)
 CINEMA_BARS = True      # sorte filmbjælker (2.39:1) i 16:9
 FILM_FX = True          # bloom, rim-light, farvegradering, vignet, filmkorn
 
