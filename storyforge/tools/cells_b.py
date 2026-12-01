@@ -273,6 +273,12 @@ audio_files = sorted((f for f in glob.glob(f"{AUDIO}/*")
                       if f.lower().endswith((".wav", ".mp3", ".m4a", ".flac", ".aac", ".ogg", ".aif", ".aiff")) and "VOICE_SAMLET" not in f),
                      key=lambda f: [int(t) if t.isdigit() else t.lower() for t in _re.split(r"(\d+)", os.path.basename(f))])
 assert audio_files, f"Læg din indtaling i {AUDIO}"
+# Ligger der en samlet optagelse (navnet indeholder "full", "fuld" eller "samlet"), bruges KUN den.
+# Ellers sættes akterne sammen i nummer-rækkefølge (AKT 1, AKT 2, AKT 3).
+full = [f for f in audio_files if _re.search(r"full|fuld|samlet|komplet", os.path.basename(f), _re.I)]
+if full:
+    print("Bruger den fulde optagelse:", os.path.basename(full[0]), "(akt-filerne ignoreres)")
+    audio_files = full[:1]
 print("Indtaling(er) i denne rækkefølge:", *[os.path.basename(f) for f in audio_files], sep="\n  ")
 # Flere filer (fx akt1, akt2, akt3) sættes sammen med 0,8 sek. pause imellem
 VOICE = f"{AUDIO}/VOICE_SAMLET.wav"

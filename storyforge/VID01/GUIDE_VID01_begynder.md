@@ -30,7 +30,7 @@ Du skal ikke lave billederne eller klippe videoen selv. Det gør en **notebook**
 
 | Dag | Hvad du gør | Hvor længe |
 |---|---|---|
-| Dag 1 | Trin 1, 2 og 3: forberedelse | 30 min |
+| Dag 1 | Trin 1 og 3: forberedelse (trin 2 er klaret) | 20 min |
 | Dag 2 | Trin 4, 5 og 6: testbilleder | 1 time |
 | Dag 3 | Trin 7: alle billederne (computeren arbejder, du venter) | 2-3 timer |
 | Dag 4 | Trin 8, 9 og 10: din stemme og selve videoen | 1 time |
@@ -60,24 +60,17 @@ Du skulle nu kunne se:
 
 ---
 
-## Trin 2. Læg dine 3 lydfiler i Drive (10 min)
+## Trin 2. Dine lydfiler i Drive ✅ (klaret)
 
-Du har allerede optaget de 3 akter. Nu skal de over i Drive.
+Du har allerede lagt dine optagelser i **VID01 → audio**:
+- `AKT 1 Antartica.wav`, `AKT 2 Antartica .wav` og `AKT 3 Antartica.wav`
+- `Antartica Full.wav` (hele optagelsen)
 
-**A. Giv filerne de rigtige navne (på din Mac)**
-1. Find de 3 lydfiler i Finder.
-2. Klik én gang på den første fil, og tryk **Enter**, så navnet kan rettes.
-3. Skriv **akt1** (lad endelsen, fx `.m4a`, blive stående), og tryk **Enter**.
-4. Gør det samme med de næste to: **akt2** og **akt3**.
+**Du behøver ikke omdøbe noget.** Notebooken bruger automatisk **den fulde optagelse**, fordi der står "Full" i navnet. Akt-filerne må gerne blive liggende som backup.
 
-   ⚠️ Rækkefølgen er vigtig. Akt 1 er starten af historien ("Thirteen of us stayed behind…").
+💡 Vil du hellere bruge de 3 akter, så flyt `Antartica Full.wav` ud af `audio`-mappen. Så sætter notebooken akterne sammen i rækkefølgen 1, 2, 3.
 
-**B. Flyt dem over i Drive**
-1. Gå tilbage til Drive i browseren, og dobbeltklik på mappen **audio** (inde i VID01).
-2. Træk de 3 filer fra Finder ind i browservinduet, og slip dem.
-3. Nede i højre hjørne står der "Uploader…". Vent, til der står **"3 uploads fuldført"**.
-
-✅ **Færdig, når** du kan se `akt1`, `akt2` og `akt3` inde i mappen `audio`. Der må ikke ligge andre lydfiler i mappen.
+✅ **Færdig.** Gå videre til trin 3.
 
 ---
 
@@ -253,8 +246,8 @@ Det sker tit på den gratis udgave og er helt i orden. Alt, der er lavet, er gem
 2. Klik **Runtime → Restart session** (Genstart session), og klik **Yes**. Det giver en frisk start.
 3. Kør **1 → 2 → 3 → 4 → 5**.
 4. Kør **celle 11 (Lyt til indtalingen)**. Den gør tre ting:
-   - viser dine filer i rækkefølgen `akt1, akt2, akt3`. Tjek, at rækkefølgen er rigtig ✔️
-   - sætter dem sammen til én lydfil
+   - skriver `Bruger den fulde optagelse: Antartica Full.wav` ✔️
+   - gør lydfilen klar
    - skriver alt, hvad du siger, ned med tidspunkter (ca. 5 minutter)
 5. Til sidst står der fx `1700 ord · 10.9 min` og de første 60 ord af din tekst. Ligner det det, du sagde? 👍
 
@@ -356,6 +349,7 @@ Forsidebilledet er det, folk ser, før de klikker. Det er næsten lige så vigti
 | "Runtime disconnected" | Colab holdt pause | Klik **Reconnect**, kør 1-5 og cellen igen. Intet er tabt |
 | "Cannot connect to GPU backend" | Dagens gratis tid er brugt | Prøv igen om nogle timer |
 | "Læg din indtaling i …" | Lydfilerne mangler | Tjek trin 2: ligger de i **VID01/audio**? |
+| Stemmen bliver læst op to gange i videoen | Både fuld optagelse og akter blev brugt | Skriv til Claude, det burde ikke ske |
 | Alt andet | | Skærmbillede (**Cmd + Shift + 4**) til Claude 📸 |
 
 ---
