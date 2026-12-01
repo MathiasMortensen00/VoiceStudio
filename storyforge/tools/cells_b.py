@@ -260,7 +260,7 @@ if done:
 md(r'''
 # Del B · Din stemme + billederne = videoen
 ## 11. Lyt til indtalingen
-Finder din lydfil i `Storyforge/VID01/audio/` og skriver alt ned med tidsstempel pr. ord (Whisper large-v3, dansk). Gemmes i `audio/transcript.json`, så det kun sker én gang.
+Finder dine lydfiler i `Storyforge/VID01/audio/` (fx `akt1`, `akt2`, `akt3`), sætter dem sammen i nummer-rækkefølge og skriver alt ned med tidsstempel pr. ord (Whisper large-v3). Gemmes i `audio/transcript.json`, så det kun sker én gang.
 ''')
 code(r'''
 import json, gc, glob, torch, numpy as np      # virker også efter "Restart session"
@@ -268,19 +268,30 @@ for _n in ("pipe", "CUT"):
     if _n in globals(): del globals()[_n]
 gc.collect(); torch.cuda.empty_cache()
 
-audio_files = sorted(f for f in glob.glob(f"{AUDIO}/*") if f.lower().endswith((".wav", ".mp3", ".m4a", ".flac", ".aac", ".ogg")))
+import subprocess, re as _re
+audio_files = sorted((f for f in glob.glob(f"{AUDIO}/*")
+                      if f.lower().endswith((".wav", ".mp3", ".m4a", ".flac", ".aac", ".ogg", ".aif", ".aiff")) and "VOICE_SAMLET" not in f),
+                     key=lambda f: [int(t) if t.isdigit() else t.lower() for t in _re.split(r"(\d+)", os.path.basename(f))])
 assert audio_files, f"Læg din indtaling i {AUDIO}"
-VOICE = audio_files[0]; print("Indtaling:", os.path.basename(VOICE))
+print("Indtaling(er) i denne rækkefølge:", *[os.path.basename(f) for f in audio_files], sep="\n  ")
+# Flere filer (fx akt1, akt2, akt3) sættes sammen med 0,8 sek. pause imellem
+VOICE = f"{AUDIO}/VOICE_SAMLET.wav"
+inputs, parts = [], []
+for k, f in enumerate(audio_files):
+    inputs += ["-i", f]; parts.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=mono,apad=pad_dur=0.8[a{k}]")
+filt = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(len(audio_files))) + f"concat=n={len(audio_files)}:v=0:a=1[out]"
+subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", filt, "-map", "[out]", "-c:a", "pcm_s16le", VOICE], check=True)
+SOURCE_ID = "|".join(f"{os.path.basename(f)}:{os.path.getsize(f)}" for f in audio_files)
 
 TRANSCRIPT = f"{AUDIO}/transcript.json"
-if os.path.exists(TRANSCRIPT) and json.load(open(TRANSCRIPT)).get("source") == os.path.basename(VOICE):
+if os.path.exists(TRANSCRIPT) and json.load(open(TRANSCRIPT)).get("source") == SOURCE_ID:
     WORDS = json.load(open(TRANSCRIPT))["words"]
 else:
     from faster_whisper import WhisperModel
     wm = WhisperModel("large-v3", device="cuda", compute_type="float16")
-    segs, info = wm.transcribe(VOICE, language="da", word_timestamps=True, vad_filter=True)
+    segs, info = wm.transcribe(VOICE, language=VOICE_LANG, word_timestamps=True, vad_filter=True)
     WORDS = [dict(w=w.word.strip(), s=round(w.start, 3), e=round(w.end, 3)) for seg in segs for w in seg.words]
-    json.dump(dict(source=os.path.basename(VOICE), words=WORDS), open(TRANSCRIPT, "w"), ensure_ascii=False)
+    json.dump(dict(source=SOURCE_ID, words=WORDS), open(TRANSCRIPT, "w"), ensure_ascii=False)
     del wm; gc.collect(); torch.cuda.empty_cache()
 print(len(WORDS), "ord ·", f"{WORDS[-1]['e']/60:.1f} min")
 print(" ".join(w["w"] for w in WORDS[:60]), "...")

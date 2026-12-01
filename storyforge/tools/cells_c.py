@@ -2,14 +2,15 @@ from cells_b import CELLS, md, code
 
 md(r'''
 ## 12. Hvornår siger du hvad? (synk)
-Matcher hvert billede med det sted i din indtaling, hvor du fortæller om det. Bruger betydningen af sætningerne (flersproget sprogmodel) + de danske nøgleord i `da`, og holder storyboardets rækkefølge.
+Hvert billede har et stikord fra manuskriptet (`say` i celle 5). Notebooken finder stikordet ordret i din indtaling og skifter billede lige før. Har du sagt det lidt anderledes, placeres billedet efter betydning i stedet (flersproget sprogmodel), og rækkefølgen holdes altid.
 
-**Vil du styre et billede præcist**, så skriv de første ord, du siger, når det skal komme, i `CUES` (fx `56: "støvlerne var våde"`). Resultatet gemmes som `timeline.csv` i Drive, hvor du også kan rette tider eller vælge en anden variant i hånden og så sætte `USE_EDITED_TIMELINE = True`.
+**Står der "ikke fundet" ved et klip**, så skriv de ord, du faktisk sagde, i `CUES` med klip-nummeret. Resultatet gemmes som `timeline.csv` i Drive, hvor du også kan rette tider eller vælge en anden variant i hånden og så sætte `USE_EDITED_TIMELINE = True`.
 ''')
 code(r'''
 CUES = {
-    # 3: "der stod fjorten par",
-    # 56: "støvlerne var våde",
+    # Stikordene fra manuskriptet står allerede i celle 5. Her kan du overstyre et klip,
+    # hvis du har sagt det anderledes i optagelsen. Nøglen er klip-nummeret i tabellen:
+    # 57: "one pair was wet",
 }
 PICK = {}          # vælg variant pr. billede, fx {25: 2, 33: 2}. Standard er v1
 USE_EDITED_TIMELINE = False
@@ -17,13 +18,17 @@ TIMELINE = f"{ROOT}/timeline.csv"
 
 import re, unicodedata
 
+NUMS = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split()
 def norm(t):
-    return re.sub(r"[^\wæøå ]", "", unicodedata.normalize("NFC", t.lower()))
+    t = re.sub(r"[^\wæøå ]", "", unicodedata.normalize("NFC", t.lower().replace("-", " ")))
+    return " ".join(NUMS[int(w)] if w.isdigit() and int(w) <= 20 else w for w in t.split())   # Whisper skriver tit 13 i stedet for thirteen
 
-def make_units(words, max_words=7, gap=0.55):
-    """Del ordene op i korte stykker: ved punktum/komma, pauser eller maks. antal ord."""
+def make_units(words, max_words=7, gap=0.55, breaks=()):
+    """Del ordene op i korte stykker: ved punktum/komma, pauser, maks. antal ord og altid lige før et stikord."""
     units, cur = [], []
     for i, w in enumerate(words):
+        if i in breaks and cur:
+            units.append(cur); cur = []
         cur.append(i)
         nxt_gap = words[i + 1]["s"] - w["e"] if i + 1 < len(words) else 9
         if len(cur) >= max_words or w["w"][-1:] in ".!?,;:" or nxt_gap > gap:
@@ -31,12 +36,15 @@ def make_units(words, max_words=7, gap=0.55):
     if cur: units.append(cur)
     return units
 
-def find_cue(words, phrase, after=0):
+def find_cue(words, phrase, after=0, window=320):
+    """Find stikordet ordret i indtalingen, men kun i de næste ~2 minutter efter det forrige stikord."""
     target = norm(phrase).split()
-    toks = [norm(w["w"]) for w in words]
-    for i in range(after, len(toks) - len(target) + 1):
-        if all(toks[i + k].startswith(target[k][:5]) for k in range(len(target))):
-            return i
+    toks = " ".join(norm(w["w"]) for w in words).split()
+    owner = [i for i, w in enumerate(words) for _ in norm(w["w"]).split()]   # token -> ord-indeks
+    start = next((k for k, o in enumerate(owner) if o >= after), len(owner))
+    for i in range(start, min(len(toks) - len(target) + 1, start + window)):
+        if all(toks[i + k][:5] == t[:5] if len(t) >= 5 else toks[i + k] == t for k, t in enumerate(target)):
+            return owner[i]
     return None
 
 def align(sim, anchors, prior=0.8):
@@ -65,12 +73,12 @@ def align(sim, anchors, prior=0.8):
 
 def shot_text(s):
     sh = SHOTS[s]
-    return f"{sh['da']}. {sh['bg']}. " + " ".join(f"{n.lower()} {p}" for n, p, *_ in sh["chars"])
+    return f"{sh['say']}. {sh['bg']}. " + " ".join(f"{n.lower()} {p}" for n, p, *_ in sh["chars"])
 
 def keyword_bonus(units_txt, seq):
     B = np.zeros((len(units_txt), len(seq)))
     for j, s in enumerate(seq):
-        keys = {k[:5] for k in norm(SHOTS[s]["da"]).split() if len(k) >= 4}
+        keys = {k[:5] for k in norm(SHOTS[s]["say"]).split() if len(k) >= 4}
         for i, t in enumerate(units_txt):
             toks = {w[:5] for w in t.split()}
             B[i, j] = 0.22 * len(keys & toks)
@@ -80,9 +88,26 @@ code(r'''
 import pandas as pd
 
 def build_timeline():
-    units = make_units(WORDS)
+    # 1) find stikordene i rækkefølge
+    cue_word, missed, after = {}, [], 0
+    for seq_i, (s, cue) in enumerate(SCRIPT):
+        cue = CUES.get(seq_i + 1, cue)            # CUES er pr. klip-nummer og overstyrer manuskriptet
+        if not cue:
+            continue
+        w = find_cue(WORDS, cue, after)
+        if w is None:
+            missed.append((seq_i + 1, s, cue)); continue
+        cue_word[seq_i] = w; after = w + 1
+    if missed:
+        print(f"{len(missed)} stikord blev ikke fundet ordret (de placeres efter betydning i stedet):")
+        for k, s, cue in missed: print(f"  klip {k} (billede {s}): '{cue}'")
+    print(f"{len(cue_word)} af {len(SCRIPT)} klip låst til et stikord")
+    # 2) del talen op, altid med et skift lige før hvert stikord
+    units = make_units(WORDS, breaks=set(cue_word.values()))
     if len(units) < len(SEQUENCE):                         # meget kort indtaling: ét ord pr. stykke
         units = [[i] for i in range(len(WORDS))]
+    unit_of = {i: k for k, u in enumerate(units) for i in u}
+    anchors = {unit_of[w]: j for j, w in cue_word.items()}
     txt = [norm(" ".join(WORDS[i]["w"] for i in u)) for u in units]
     from sentence_transformers import SentenceTransformer
     st = SentenceTransformer("sentence-transformers/paraphrase-multilingual-mpnet-base-v2", device="cuda")
@@ -93,14 +118,6 @@ def build_timeline():
     sim = E @ S.T
     sim = (sim - sim.mean(1, keepdims=True)) / (sim.std(1, keepdims=True) + 1e-6) * 0.15
     sim += keyword_bonus(txt, SEQUENCE)
-    anchors, after = {}, 0
-    for seq_i, s in enumerate(SEQUENCE):
-        if s in CUES:
-            w = find_cue(WORDS, CUES[s], after)
-            if w is None:
-                print(f"! Fandt ikke '{CUES[s]}' (billede {s})"); continue
-            u = next(k for k, un in enumerate(units) if w in un)
-            anchors[u] = seq_i; after = w
     starts = align(sim, anchors)
     end_audio = WORDS[-1]["e"] + 0.8
     rows = []
@@ -130,6 +147,7 @@ import subprocess, shutil, matplotlib
 
 CAPTIONS = True         # store undertekster, 1-3 ord ad gangen, nøgleord i gult
 WHOOSH = True           # svag lyd ved billedskift
+MAX_SHOT = 6.0          # længste tid ét billede står uden ny vinkel (sek.)
 FPS = 30
 TMP = "/content/render"; shutil.rmtree(TMP, ignore_errors=True); os.makedirs(TMP)
 FONT_DIR = os.path.join(matplotlib.get_data_path(), "fonts", "ttf")   # DejaVu Sans Bold følger med
@@ -183,8 +201,8 @@ def write_ass(words, path):
         lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,{{\\fad(40,40)\\t(0,90,\\fscx112\\fscy112)\\t(90,180,\\fscx100\\fscy100)}}{text}")
     open(path, "w", encoding="utf-8").write(head + "\n".join(lines) + "\n")
 
-# Nøgleord fra storyboardet lyser gult i underteksterne (fanger øjet, øger fastholdelse)
-HILITE = {k[:5] for s in SHOTS.values() for k in norm(s["da"]).split() if len(k) >= 5}
+# Nøgleordene i HILITE_WORDS (celle 3) lyser gult i underteksterne (fanger øjet, øger fastholdelse)
+HILITE = {norm(w)[:5] for w in HILITE_WORDS}
 
 def sfx_track(tl, dur, path, sr=48000):
     """Svag 'whoosh' ved hvert billedskift (lavet af filtreret støj, ingen licens nødvendig)."""
@@ -201,13 +219,20 @@ def sfx_track(tl, dur, path, sr=48000):
 
 def render_video(tl, final):
     parts = []
+    move = 0
     for i, r in tl.reset_index(drop=True).iterrows():
+        shot = int(r["billede"])
         img = os.path.join(OUT, r["fil"])
+        variants = sorted(glob.glob(os.path.join(OUT, f"VID01_S{shot:02d}_v*.png")))
         if not os.path.exists(img):
-            alt = sorted(glob.glob(os.path.join(OUT, f"VID01_S{int(r['billede']):02d}_v*.png")))
-            assert alt, f"Mangler billede {r['fil']} - lav det i Del A først"
-            img = alt[0]
-        out = f"{TMP}/c{i:03d}.mp4"; render_clip(i, img, float(r["slut"]) - float(r["start"]), out, int(r["billede"])); parts.append(out)
+            assert variants, f"Mangler billede {r['fil']} - lav det i Del A først"
+            img = variants[0]
+        dur = float(r["slut"]) - float(r["start"])
+        n = max(1, int(np.ceil(dur / MAX_SHOT)))           # lange klip deles op: ny vinkel/variant hvert ~MAX_SHOT sek.
+        for k in range(n):
+            pic = img if k == 0 or len(variants) < 2 else variants[(variants.index(img) + k) % len(variants)] if img in variants else img
+            out = f"{TMP}/c{i:03d}_{k}.mp4"
+            render_clip(move, pic, dur / n, out, shot if k == 0 else None); parts.append(out); move += 1
         if i % 10 == 0: print(f"klip {i+1}/{len(tl)}")
     open(f"{TMP}/list.txt", "w").write("".join(f"file '{p}'\n" for p in parts))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{TMP}/list.txt", "-c", "copy", f"{TMP}/video.mp4"], check=True)
@@ -232,7 +257,11 @@ Kapitler ud fra hvornår akt 2 og 3 starter i din indtaling. Kopiér dem ind i b
 code(r'''
 def ts(t): return f"{int(t//60)}:{int(t%60):02d}"
 first = lambda shot: float(tl.loc[tl["billede"] == shot, "start"].iloc[0])
-chapters = [(0, "Fjorten par støvler"), (first(23), "Rebet til masten"), (first(47), "Den fjortende køje"), (first(68), "Solen vender tilbage")]
+chapters = [(0, "Cold open"), (first(4), "The last plane"), (first(8), "The station"), (first(14), "Day 35: The boots"),
+            (first(20), "Day 48: The cold"), (first(23), "Day 55: Whiteout"), (first(31), "Day 71: Fire"),
+            (first(36), "Day 104: The doctor"), (first(41), "Day 126: Midwinter"), (first(47), "Day 140: Water"),
+            (first(51), "Day 150: The third quarter"), (first(56), "Day 163: Wet boots"), (first(60), "Day 188: The fourteenth bunk"),
+            (first(65), "Day 200: Headcount"), (first(68), "Day 219: The cook"), (first(75), "Day 240: The first plane")]
 txt = "\\n".join(f"{ts(t)} {name}" for t, name in chapters)
 open(f"{ROOT}/chapters.txt", "w").write(txt); print(txt)
 ''')

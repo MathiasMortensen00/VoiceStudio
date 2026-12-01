@@ -20,11 +20,8 @@ Notebooken er testet her, men ikke på et rigtigt grafikkort endnu. Får du en r
 
 ---
 
-## Trin 1. Manuskriptet i Drive (5 min)
-1. Gå til **drive.google.com** → `Storyforge` → `STORYBOARD`.
-2. Læg manuskriptet til VID01 ind og kald det `VID01_manuskript`. Et Google Doc eller en .txt-fil virker begge.
-3. Skriv til mig her: **"Manuskriptet ligger i Drive"**.
-   Så retter jeg de danske nøgleord i notebooken (`da`), så de passer præcist til dine ord, og skriver et par faste startord (`CUES`) ind til de vigtige billeder. Det gør synken meget mere præcis.
+## Trin 1. Manuskriptet ✅ (klaret)
+Manuskript v3 ligger i `Storyforge/STORYBOARD/VID01_manuskript_v3.txt`. Hvert billede er låst til et stikord fra teksten, fx skifter billedet til de våde støvler præcis når du siger *"One pair was wet"*. Har du sagt en sætning anderledes i optagelsen end i manuskriptet, finder notebooken den alligevel efter betydning. Du kan også rette den i `CUES` (trin 9).
 
 ## Trin 2. Hugging Face-adgang til FLUX (10 min, én gang)
 FLUX er den model, der laver de flotte filmbaggrunde. Den er gratis, men du skal acceptere vilkårene:
@@ -33,21 +30,13 @@ FLUX er den model, der laver de flotte filmbaggrunde. Den er gratis, men du skal
 3. Gå til **huggingface.co/settings/tokens** → **Create new token** → vælg **Read** → kopiér den (den starter med `hf_`).
 4. Gem den i Noter, så du har den til trin 4.
 
-## Trin 3. Optag din stemme på iPhone (30 min)
-**Forberedelse**
-- Gå til iPhone **Indstillinger → Apps → Diktafon → Lydkvalitet → Lossless**.
-- Optag et stille sted med bløde ting omkring dig. Et klædeskab eller et soveværelse med dyne virker godt. Undgå køkken og badeværelse, for de giver ekko.
-- Hold telefonen 15-20 cm fra munden, lidt ved siden af, så du ikke puster direkte i mikrofonen.
+## Trin 3. Din voiceover (3 akter) i Drive (5 min)
+Du har allerede optaget de 3 akter på engelsk. Sådan kommer de i Drive:
+1. Omdøb filerne på Mac'en, så rækkefølgen er tydelig: **`akt1`**, **`akt2`**, **`akt3`** (behold endelsen, fx `akt1.m4a`). Notebooken sætter dem sammen i nummer-rækkefølge med en kort pause imellem.
+2. Gå til **drive.google.com** → `Storyforge` → `VID01` → `audio`, og træk de 3 filer ind.
+3. Der må ikke ligge andre lydfiler i mappen.
 
-**Mens du optager**
-- Læs roligt, lidt langsommere end du taler normalt, og hold en lille pause mellem afsnit.
-- Siger du forkert, så hold 2 sekunders pause og læs **hele sætningen** igen. Bagefter klipper du den forkerte version væk: tryk på optagelsen → **⋯ → Rediger optagelse → beskær-ikonet**.
-- Start gerne med den mest mystiske sætning (hook) inden for de første 3 sekunder, fx *"Vi var tretten mennesker på stationen. Hver morgen stod der fjorten par støvler."*
-
-**Få filen over i Drive**
-- På iPhone: tryk på optagelsen → **⋯ → Del → Gem i Arkiver → Google Drive → Storyforge → VID01 → audio**.
-  *Eller:* AirDrop den til Mac'en, gå til drive.google.com → `Storyforge/VID01/audio`, og træk filen ind.
-- Der må kun ligge **én** lydfil i `audio`-mappen.
+Formaterne m4a, mp3, wav og aiff virker alle.
 
 ---
 
@@ -85,14 +74,14 @@ FLUX er den model, der laver de flotte filmbaggrunde. Den er gratis, men du skal
 
 ## Trin 8. Stemmen bliver skrevet ned (5-10 min)
 1. Gå til en ny session: **Runtime → Restart session**. Kør derefter **1, 2, 3, 4, 5**.
-2. Kør **11**. Whisper lytter til din optagelse og skriver hvert ord ned med tidspunkt. Du ser de første 60 ord. Tjek, at de ligner det, du sagde.
+2. Kør **11**. Den sætter dine 3 akter sammen, og Whisper lytter til dem og skriver hvert ord ned med tidspunkt. Du ser de første 60 ord. Tjek, at de ligner det, du sagde.
 
 ## Trin 9. Billederne synkes til din stemme (5 min)
-**Sådan virker det:** Hvert billede i storyboardet har nogle danske nøgleord. Notebooken finder stedet i din optagelse, hvor du siger noget, der betyder det samme. Rækkefølgen holdes, og billedet skifter lige før det ord, du siger.
+**Sådan virker det:** Hvert billede i storyboardet har nogle danske nøgleord. Hvert billede har et stikord fra manuskriptet. Notebooken finder stikordet ordret i din optagelse og skifter billede lige før det. Står der "ikke fundet" ved et klip, har du sagt det lidt anderledes. Så placeres det efter betydning, eller du skriver de ord, du faktisk sagde, i `CUES` med klip-nummeret.
 
 1. Kør begge celler under **12**. Du får en tabel med billede, start, slut og den tekst, du siger.
 2. Læs de vigtigste linjer igennem. Ligger et billede forkert, kan du rette det på to måder:
-   - **Nemt:** I `CUES` skriver du de første ord, du siger, når billedet skal komme, fx `56: "støvlerne var våde",`. Kør begge celler i **12** igen.
+   - **Nemt:** I `CUES` skriver du klip-nummeret og de ord, du faktisk sagde, fx `57: "one pair was wet",`. Kør begge celler i **12** igen.
    - **Helt præcist:** Åbn `Storyforge/VID01/timeline.csv` i Google Sheets, ret `start`-tiden, og gem. Sæt `USE_EDITED_TIMELINE = True`, og kør **12** igen.
    - Vil du bruge variant 2 af et billede, så skriv den i `PICK`, fx `PICK = {25: 2}`.
 
@@ -107,7 +96,7 @@ FLUX er den model, der laver de flotte filmbaggrunde. Den er gratis, men du skal
 ## Trin 11. Thumbnail (20 min)
 1. Hent det billede, der fanger mest, fra `images_v3`. Det kan være S56 (de våde støvler), S03 eller S62.
 2. Åbn det i **Keynote** eller **Canva** i formatet 1280×720.
-3. Skriv **"14?"** eller **"DER VAR KUN 13"** med stort: maks. 3 ord, gul eller hvid tekst med tyk sort kant.
+3. Skriv **"14?"** eller **"WE WERE 13"** med stort: maks. 3 ord, gul eller hvid tekst med tyk sort kant.
 4. Er et ansigt med, så gør det stort og forskrækket. Ansigter med tydelige følelser får flere klik.
 
 ## Trin 12. Upload på YouTube (20 min)
@@ -129,7 +118,7 @@ FLUX er den model, der laver de flotte filmbaggrunde. Den er gratis, men du skal
 | "GatedRepoError" eller "401" | Trin 2 mangler, eller `HF_TOKEN` er ikke sat. Notebooken skifter selv til SDXL, men FLUX er pænere. |
 | "CUDA out of memory" | Runtime → Restart session, kør 1-5 og derefter cellen igen |
 | "Runtime disconnected" | Reconnect, kør 1-5 og cellen igen. Intet går tabt |
-| "Læg din indtaling i ..." | Lydfilen ligger ikke i `VID01/audio`, eller den har et forkert format |
+| "Læg din indtaling i ..." | Lydfilerne ligger ikke i `VID01/audio`, eller de har et forkert format |
 | Alt andet | Skærmbillede af fejlen → send til mig her |
 
 ## Når VID01 er ude
