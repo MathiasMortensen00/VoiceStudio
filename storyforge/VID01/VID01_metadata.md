@@ -2,7 +2,7 @@
 
 ## Titelforslag (A/B-test to af dem)
 1. 13 of Us Stayed Behind in Antarctica. On Day 200, the Radio Said 14.
-2. 240 Days Cut Off in Antarctica. Every Morning There Were 14 Pairs of Boots.
+2. 240 Days Cut Off in Antarctica. Then There Were 14 Pairs of Boots.
 3. Something Pulled the Rope Back (Antarctica, Winter-Over)
 
 ## Thumbnail
