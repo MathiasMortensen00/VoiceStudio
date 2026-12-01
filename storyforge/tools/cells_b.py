@@ -263,7 +263,7 @@ md(r'''
 Finder din lydfil i `Storyforge/VID01/audio/` og skriver alt ned med tidsstempel pr. ord (Whisper large-v3, dansk). Gemmes i `audio/transcript.json`, så det kun sker én gang.
 ''')
 code(r'''
-import json
+import json, gc, glob, torch, numpy as np      # virker også efter "Restart session"
 for _n in ("pipe", "CUT"):
     if _n in globals(): del globals()[_n]
 gc.collect(); torch.cuda.empty_cache()
