@@ -25,7 +25,8 @@ FLUX.1 schnell (Apache-2.0) · SDXL base 1.0 (CreativeML Open RAIL++-M) · IP-Ad
 
 md("## 1. Installér værktøjer (ca. 2-3 min)")
 code(r'''
-!pip -q install diffusers bitsandbytes sentencepiece "rembg[cpu]" faster-whisper sentence-transformers   # uden -U: så genstarter Colab ikke
+!pip freeze | grep -iE "^(pillow|numpy|torch)==" > /content/keep.txt   # lås versionerne, så Colab ikke skal genstarte
+!pip -q install -c /content/keep.txt diffusers bitsandbytes sentencepiece faster-whisper sentence-transformers
 !apt-get -qq install -y ffmpeg fonts-dejavu-core > /dev/null
 import torch
 print("GPU:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "INGEN GPU - vælg T4 under Runtime")
@@ -64,14 +65,17 @@ else:
 
 BG_MODEL = "sdxl"       # "sdxl" virker på gratis Colab. "flux" er flottere, men kræver Colab Pro med "Høj RAM" (ellers går sessionen ned)
 CINEMA_BARS = True      # sorte filmbjælker (2.39:1) i 16:9
+CHAR_SCALE = 1.3        # figurernes størrelse i billedet (1.0 = lille, 1.3 = tæt på kameraet som i referencen)
+BG_VERSION = "b"        # skift bogstavet for at lave alle baggrunde om (de gamle bliver liggende)
 FILM_FX = True          # bloom, rim-light, farvegradering, vignet, filmkorn
 
 # Baggrunde: blockbuster-animationsfilm-look, ALTID uden mennesker (figurerne sættes ind bagefter)
-BG_STYLE = ("film still from a big-budget 3D animated feature film, cinematic lighting, volumetric light rays and haze, "
+BG_STYLE = ("eye-level camera, realistic human-scale proportions, "
+            "film still from a big-budget 3D animated feature film, cinematic lighting, volumetric light rays and haze, "
             "ray-traced reflections on wet and metal surfaces, soft global illumination, deep contact shadows, "
             "physically based materials, rich textures, anamorphic lens, shallow depth of field, subtle lens flare, "
             "dramatic composition with empty space in the foreground, empty scene, no people, no characters")
-BG_NEGATIVE = ("people, person, human, man, woman, character, figure, crowd, silhouette, body, face, hands, "
+BG_NEGATIVE = ("ship, boat, giant objects, macro, extreme close-up, low angle, people, person, human, man, woman, character, figure, crowd, silhouette, body, face, hands, "
                "text, letters, watermark, logo, blurry, grainy, photograph, photorealistic, sketch")
 
 # Figurer: flad 2D-tegneserie, samme opskrift for alle
@@ -152,7 +156,7 @@ SHOTS = {
     1:  dict(bg="dark station radio room, old radio console glowing amber, headset on the desk, frost on a small window", chars=[], say="the radio told us"),
     2:  dict(bg="long dining table in a dim station mess hall, fourteen chairs, one empty chair at the far end lit by a single lamp",
              chars=[("CREW_GROUP", "standing behind a table, nervous, looking at each other", 0.42, 0.42)], say="thirteen of us stayed behind"),
-    3:  dict(bg="narrow entry corridor with a long row of snow boots on the floor under one warm bulb",
+    3:  dict(bg="wide shot of a narrow entry corridor seen from eye level, along the left wall a low row of small pairs of snow boots on the floor, one warm bulb on the ceiling, the corridor fills the frame",
              chars=[("NARRATOR", "standing, seen from behind, looking down at the boots", 0.5, 0.62)], say="the station engineer"),
     4:  dict(bg="ski-equipped cargo plane taking off from a snow runway, low sun, long shadows, blowing snow",
              chars=[("CREW_GROUP", "waving goodbye, seen from behind", 0.25, 0.3)], say="the last plane left"),
@@ -174,7 +178,7 @@ SHOTS = {
              chars=[("NARRATOR", "sitting on the edge of a bed, tired, wide awake eyes", 0.45, 0.5)], say="your body loses track"),
     16: dict(bg="station corridor lit by very bright white therapy lamps",
              chars=[("CREW_GROUP", "shielding their eyes from bright light", 0.5, 0.5)], say="the doctor put bright lamps"),
-    17: dict(bg="a long row of snow boots under one warm bulb in a narrow corridor, close, low angle", chars=[], say="i counted the boots"),
+    17: dict(bg="medium shot of a low row of fourteen small pairs of snow boots along the base of a corridor wall, one warm bulb, seen from eye level", chars=[], say="i counted the boots"),
     18: dict(bg="galley doorway with steam behind it, warm light",
              chars=[("COOK", "shrugging, unbothered", 0.5, 0.65)], say="the cook shrugged"),
     19: dict(bg="open logbook with handwriting and a pen under a desk lamp, close-up", chars=[], say="i wrote it in the log"),
@@ -186,7 +190,7 @@ SHOTS = {
     23: dict(bg="tall radio mast silhouette in darkness, a flagged rope line leading from the station door into the night", chars=[], say="the radio antenna went silent"),
     24: dict(bg="open airlock door, wind-driven snow blowing in, rope tied at the door",
              chars=[("NARRATOR", "holding a rope, leaning into the wind", 0.38, 0.55), ("MECHANIC", "holding the door open, worried", 0.74, 0.55)], say="the mechanic suited up"),
-    25: dict(bg="total whiteout blizzard, no horizon, no shadows, a rope line disappearing into white",
+    25: dict(bg="total whiteout blizzard on a flat ice field, no horizon, no shadows, a thin guide rope on short wooden stakes disappearing into white snow, no ship, no boat",
              chars=[("NARRATOR", "clinging to a rope with both hands, scared, leaning into the wind", 0.5, 0.45)], say="the storm came out of nowhere"),
     26: dict(bg="frozen rope with little flags in blowing snow, close-up", chars=[], say="i held the line with both hands"),
     27: dict(bg="a rope pulled taut, disappearing into pure white snow, nobody at the other end", chars=[], say="the rope went tight"),
@@ -233,9 +237,9 @@ SHOTS = {
     54: dict(bg="silent dinner table with bowls, dim light",
              chars=[("CREW_GROUP", "eating silently, looking down", 0.5, 0.45)], say="dinner went silent"),
     55: dict(bg="logbook page with handwriting, close-up, desk lamp", chars=[], say="my own handwriting"),
-    56: dict(bg="a row of snow boots under one warm bulb, one pair wet with a small pool of meltwater, reflecting the bulb", chars=[], say="one pair was wet"),
+    56: dict(bg="medium shot of a low row of small pairs of snow boots along a corridor wall, one pair wet with a small pool of meltwater on the floor reflecting a warm bulb, seen from eye level", chars=[], say="one pair was wet"),
     57: dict(bg="airlock control panel with small green indicator lights", chars=[], say="i checked the door log"),
-    58: dict(bg="narrow corridor with a long row of snow boots under one warm bulb",
+    58: dict(bg="wide shot of a narrow corridor seen from eye level, a low row of small pairs of snow boots along the wall, one warm bulb, the corridor fills the frame",
              chars=[("COOK", "seen from behind, staring at the boots, worried", 0.5, 0.62)], say="the cook stared at those boots"),
     59: dict(bg="dark entry corridor, one warm bulb left on above the door", chars=[], say="i left a light on"),
     60: dict(bg="dark station corridor, crossing flashlight beams",
@@ -257,10 +261,10 @@ SHOTS = {
     71: dict(bg="tall lattice radio mast in a storm, a small red light at the top", chars=[], say="he made it to the mast"),
     72: dict(bg="empty rope line in a storm at night",
              chars=[("CREW_GROUP", "searching with flashlights", 0.5, 0.4)], say="they searched for days"),
-    73: dict(bg="narrow corridor with a long row of snow boots under one warm bulb",
+    73: dict(bg="wide shot of a narrow corridor seen from eye level, a low row of small pairs of snow boots along the wall, one warm bulb, the corridor fills the frame",
              chars=[("COOK", "placing an old pair of boots at the end of a row, sad", 0.62, 0.6)], say="the boots by the door are his"),
     75: dict(bg="deep footprints in fresh snow leading straight to a station door, none leading away, low morning sun", chars=[], say="there were footprints"),
-    76: dict(bg="a long row of dry snow boots, warm morning light", chars=[], say="i counted the boots out loud"),
+    76: dict(bg="medium shot of a low row of small pairs of dry snow boots along a corridor wall, warm morning light, seen from eye level", chars=[], say="i counted the boots out loud"),
     77: dict(bg="a bunk with the blanket tucked tight, morning light", chars=[], say="the fourteenth bunk was made"),
     78: dict(bg="breakfast table with thirteen plates, golden light through the window",
              chars=[("CREW_GROUP", "eating breakfast, relieved", 0.5, 0.45)], say="the cook set thirteen plates"),

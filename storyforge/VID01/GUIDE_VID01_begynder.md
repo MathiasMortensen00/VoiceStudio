@@ -74,7 +74,10 @@ Du har allerede lagt dine optagelser i **VID01 → audio**:
 
 ---
 
-## Trin 3. Lav en gratis Hugging Face-nøgle (15 min, kun én gang)
+## Trin 3. Lav en gratis Hugging Face-nøgle ✅ (klaret)
+
+💡 Med gratis Colab bruger notebooken SDXL til baggrundene, og den kræver ingen nøgle. Nøglen skal kun bruges, hvis du senere får Colab Pro og vil bruge FLUX.
+
 
 **Hvorfor?** De flotte filmbaggrunde laves af en gratis billedmodel, der hedder **FLUX**. Den ligger på en side, der hedder **Hugging Face**, og du skal have en adgangsnøgle for at bruge den. Nøglen kan du bruge til alle fremtidige videoer.
 
@@ -141,69 +144,34 @@ Går Mac'en i dvale, stopper alt.
 
 ---
 
-## Trin 5. Lav de første testbilleder (40 min, mest ventetid)
+## Trin 5. Lav de første testbilleder (15-20 min, mest ventetid)
 
 **Sådan kører du en celle**
 Hver celle har en lille **▶-knap** til venstre. Du skal måske holde musen over cellen for at se den.
 - Klik på ▶.
 - Mens den kører, drejer der en ring ⭕ om knappen.
-- Når den er færdig, kommer der et **grønt flueben ✓** og et tal.
+- Når den er færdig, kommer der et **grønt flueben ✓**.
 - **Vent altid på det grønne flueben**, før du starter næste celle.
 
-Overskrifterne i notebooken har numre: "1. Installér værktøjer", "2. Forbind Google Drive" og så videre. Følg numrene.
+**Den nemme måde: "Kør før"**
+1. Rul ned til overskriften **"9. Figurer + VFX-kompositing"**, og klik én gang inde i den grå kodekasse under den.
+2. Klik på menuen **Kørselstid** øverst → **Kør før**.
+   - Nu kører Colab alle cellerne over den, én efter én. Det tager ca. 10-15 minutter, og du kan se ⭕ hoppe fra celle til celle.
+   - Kommer der en advarsel "Denne notesbog er ikke oprettet af Google", så klik **Kør alligevel**.
+   - Kommer der et vindue om Google Drive, så klik **Opret forbindelse til Google Drev**, vælg din konto, og klik **Fortsæt/Tillad**.
+3. Under overskriften **"7-8. Figurerne tegnes"** kommer der en række med alle figurerne. Det er bare et prøveark, og du skal ikke vælge noget.
+4. Når alle cellerne over 9 har et grønt ✓, klikker du **▶ på celle 9**. Den sætter figurerne ind i baggrundene (få sekunder pr. billede).
+5. Klik **▶ på celle 10 (Status og oversigt)**. Nu ser du dine 6 færdige testbilleder! 🎉
 
-**Kør disse, én ad gangen:**
-
-1. **Celle 1 (Installér værktøjer)**. Klik ▶.
-   - Kommer der en advarsel "This notebook was not authored by Google", så klik **Run anyway** (Kør alligevel).
-   - Den tager 2-3 minutter. Til sidst står der `GPU: Tesla T4`. 👍
-2. **Celle 2 (Forbind Google Drive)**. Klik ▶.
-   - Et vindue spørger om adgang til Google Drive. Klik **Connect to Google Drive**, vælg din konto, og klik **Fortsæt/Tillad** på alt.
-   - Til sidst står der `Billeder gemmes i: …`. 👍
-3. **Celle 3 (Indstillinger)**. Klik ▶ uden at ændre noget. Den laver 6 testbilleder først.
-4. **Celle 3b (Log ind på Hugging Face)**. Klik ▶. Der skal stå `Logget ind`. 👍
-5. **Celle 4 (Figurerne)**. Klik ▶.
-6. **Celle 5 (Billedlisten)**. Klik ▶. Der står `79 billeder, 83 klip i videoen`. 👍
-7. **Celle 6 (Baggrunde)**. Klik ▶. ☕ **Nu skal du vente ca. 15-20 minutter.**
-   - Første gang henter den FLUX (stor fil). Derefter skriver den `baggrund S03 v1 (55 sek.)` og så videre.
-   - Til sidst står der `Baggrunde klar`. 👍
-8. **Celle 7 (Indlæs figur-modellen)**. Klik ▶. Vent ca. 5 minutter, til der står `Klar`.
-9. **Celle 8 (Modelark)**, den første af de to celler under overskriften. Klik ▶. ☕ **Ca. 15 minutter.**
-   - Til sidst ser du en stor oversigt med **4 udgaver af hver figur** (fortælleren, kokken, lægen osv.).
-
-✅ **Færdig, når** du kan se oversigten med figurerne i 4 udgaver.
+✅ **Færdig, når** du kan se de 6 testbilleder.
 
 ---
 
-## Trin 6. Vælg dine figurer og se testbillederne (15 min)
+## Trin 6. Vis Claude resultatet (5 min)
 
-**A. Vælg den bedste udgave af hver figur**
-1. Kig på oversigten. Hver række er én figur, og hver har nummer **v1, v2, v3 og v4**.
-2. Find den, du synes er bedst, i hver række: tydeligt ansigt, flotte farver, hele kroppen med.
-3. Skriv dem ned, fx: Fortæller v3, Kok v1, Læge v2 …
-
-**B. Skriv dine valg ind**
-1. Find den næste celle. Den starter med `# Skriv nummeret (1-4) på den bedste udgave af hver figur`.
-2. Der står en linje som `"NARRATOR": 1, "COOK": 1, ...`.
-3. Ret tallene til dine valg. Brug kun tallene 1, 2, 3 eller 4.
-   - NARRATOR = fortælleren
-   - COOK = kokken
-   - DOCTOR = lægen
-   - MECHANIC = mekanikeren
-   - RADIO = radiomanden
-   - PILOT = piloten
-   - TECH = den unge tekniker
-   - CREW = besætningsmedlem
-4. Klik ▶ på cellen.
-
-**C. Lav testbillederne færdige**
-1. **Celle 9 (Figurer + VFX)**. Klik ▶. Vent ca. 10 minutter.
-2. **Celle 10 (Status og oversigt)**. Klik ▶. Nu ser du dine 6 færdige testbilleder! 🎉
-
-**D. Vis Claude resultatet**
 Tag et skærmbillede af oversigten (**Cmd + Shift + 4**), og send det til Claude med en kort besked, fx "testbillederne er klar". Claude justerer det, der skal rettes, før du laver alle 79.
 
-✅ **Færdig, når** du har sendt skærmbilledet, og Claude har sagt **"kør resten"**.
+✅ **Færdig, når** Claude har sagt **"kør resten"**.
 
 Når du er færdig for i dag, går du til Terminal og trykker **Ctrl + C**. Colab-fanen kan du bare lukke.
 
@@ -219,15 +187,14 @@ Når du er færdig for i dag, går du til Terminal og trykker **Ctrl + C**. Cola
 2. Find **celle 3 (Indstillinger)**, og ret to linjer:
    - `VARIANTS = 2` ændrer du til `VARIANTS = 1`
    - `SHOTS_TO_RUN = [3, 10, 25, 33, 45, 73]` ændrer du til `SHOTS_TO_RUN = "all"` (med anførselstegn)
-3. Kør cellerne i denne rækkefølge, og vent på det grønne flueben hver gang:
-   **1 → 2 → 3 → 3b → 4 → 5 → 6** ☕ (ca. 1-1,5 time) **→ 7 → cellen med dine figurvalg → 9** ☕ (ca. 45 min)
-   - Celle 8 (den med de 4 udgaver) springer du over i dag. Du har allerede valgt.
+3. Klik i cellen under **"9. Figurer + VFX-kompositing"**, og vælg **Kørselstid → Kør før**. ☕ Celle 6 laver alle baggrundene (ca. 45-60 min).
+4. Når alt over celle 9 har et grønt ✓, klikker du **▶ på celle 9** (ca. 5 min).
 4. Du kan sagtens lave andet imens, bare Colab-fanen er åben.
 
 **Hvis der står "Runtime disconnected" eller "Afbrudt"**
 Det sker tit på den gratis udgave og er helt i orden. Alt, der er lavet, er gemt.
 1. Klik **Reconnect** (Opret forbindelse igen).
-2. Kør **1 → 2 → 3 → 3b → 4 → 5** igen, og derefter den celle, du var nået til. Den springer automatisk over det, der allerede er lavet.
+2. Klik i den celle, du var nået til, og vælg **Kørselstid → Kør før**. Kør derefter din celle. Den springer automatisk over det, der allerede er lavet.
 3. Står der "Cannot connect to GPU backend", har du brugt dagens gratis tid. Prøv igen et par timer senere eller i morgen.
 
 5. Kør til sidst **celle 10**. Der skal stå: `Færdige billeder: 79 · mangler: ingen`. 🎉
@@ -244,7 +211,7 @@ Det sker tit på den gratis udgave og er helt i orden. Alt, der er lavet, er gem
 
 1. Åbn notebooken. Start `caffeinate -d`.
 2. Klik **Runtime → Restart session** (Genstart session), og klik **Yes**. Det giver en frisk start.
-3. Kør **1 → 2 → 3 → 4 → 5**.
+3. Klik i cellen under **"11. Lyt til indtalingen"**, og vælg **Kørselstid → Kør før**. Det, der allerede er lavet, springes over, men det tager stadig nogle minutter.
 4. Kør **celle 11 (Lyt til indtalingen)**. Den gør tre ting:
    - skriver `Bruger den fulde optagelse: Antartica Full.wav` ✔️
    - gør lydfilen klar
