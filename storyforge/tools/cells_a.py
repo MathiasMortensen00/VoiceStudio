@@ -25,11 +25,29 @@ FLUX.1 schnell (Apache-2.0) · SDXL base 1.0 (CreativeML Open RAIL++-M) · IP-Ad
 
 md("## 1. Installér værktøjer (ca. 2-3 min)")
 code(r'''
-!pip freeze | grep -iE "^(pillow|numpy|torch)==" > /content/keep.txt   # lås versionerne, så Colab ikke skal genstarte
-!pip -q install -c /content/keep.txt diffusers bitsandbytes sentencepiece faster-whisper sentence-transformers
-!apt-get -qq install -y ffmpeg fonts-dejavu-core > /dev/null
-import torch
-print("GPU:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "INGEN GPU - vælg T4 under Runtime")
+import subprocess, sys
+def sh(cmd): return subprocess.run(cmd, shell=True, capture_output=True, text=True)
+
+gpu = sh("nvidia-smi -L").stdout.strip()
+if not gpu:
+    raise SystemExit("⚠️ Der er ikke valgt et grafikkort. Klik Kørselstid → Skift kørselstidstype → T4 GPU → Gem. "
+                     "Kør derefter denne celle igen. (Kan du ikke vælge T4, er dagens gratis GPU-tid brugt.)")
+print("Grafikkort:", gpu)
+
+# lås Pillow/numpy, så Colab ikke skal genstarte bagefter
+sh('pip freeze | grep -iE "^(pillow|numpy)==" > /content/keep.txt')
+r = sh("pip -q install -c /content/keep.txt diffusers bitsandbytes sentencepiece faster-whisper sentence-transformers")
+if r.returncode: print(r.stderr[-1500:])
+sh("apt-get -qq install -y ffmpeg fonts-dejavu-core")
+
+chk = sh(f"{sys.executable} -c 'import torch; print(torch.cuda.is_available())'").stdout.strip()
+if chk != "True":
+    print("PyTorch mangler GPU-understøttelse. Installerer den rigtige version (2-4 min) ...")
+    sh("pip -q install --force-reinstall torch torchvision --index-url https://download.pytorch.org/whl/cu126")
+    chk = sh(f"{sys.executable} -c 'import torch; print(torch.cuda.is_available())'").stdout.strip()
+    print("GPU virker nu:", chk)
+    raise SystemExit("✅ Rettet. Klik Kørselstid → Genstart session, og brug så Kør før igen (denne celle springer det over næste gang).")
+print("✅ Alt klar: PyTorch kan bruge grafikkortet")
 ''')
 
 md("## 2. Forbind Google Drive")
