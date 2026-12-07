@@ -16,21 +16,21 @@ A winter-over story told by the station engineer: the last plane, a whiteout on 
 
 ⏱️ Chapters
 0:00 Cold open
-0:15 The last plane
-0:54 The station
-1:42 Day 35: The boots
-2:26 Day 48: The cold
-2:57 Day 55: Whiteout
-4:01 Day 71: Fire
-4:48 Day 104: The doctor
-5:36 Day 126: Midwinter
-6:16 Day 140: Water
-7:00 Day 150: The third quarter
-7:39 Day 163: Wet boots
-8:14 Day 188: The fourteenth bunk
-8:55 Day 200: Headcount
-9:21 Day 219: The cook
-10:20 Day 240: The first plane
+0:16 The last plane
+1:01 The station
+1:51 Day 35: The boots
+2:38 Day 48: The cold
+3:11 Day 55: Whiteout
+4:19 Day 71: Fire
+5:09 Day 104: The doctor
+6:02 Day 126: Midwinter
+6:44 Day 140: Water
+7:31 Day 150: The third quarter
+8:14 Day 163: Wet boots
+8:54 Day 188: The fourteenth bunk
+9:37 Day 200: Headcount
+10:06 Day 219: The cook
+11:10 Day 240: The first plane
 
 📚 Inspired by:
 • Leonid Rogozov's self-performed appendectomy at Novolazarevskaya Station, Antarctica, 1961
