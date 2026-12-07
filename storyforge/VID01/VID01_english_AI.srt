@@ -27,1258 +27,1270 @@ fix.
 This is the one thing I never could.
 
 8
-00:00:14,880 --> 00:00:16,039
+00:00:17,280 --> 00:00:18,439
 The last plane
 
 9
-00:00:17,339 --> 00:00:19,539
+00:00:19,739 --> 00:00:21,939
 left at 2:10 in the afternoon.
 
 10
-00:00:20,000 --> 00:00:22,079
+00:00:22,399 --> 00:00:24,479
 I stood on the ice and watched it
 
 11
-00:00:21,879 --> 00:00:23,179
+00:00:24,279 --> 00:00:25,579
 shrink into the white.
 
 12
-00:00:23,699 --> 00:00:25,259
+00:00:26,099 --> 00:00:27,659
 Then the sound was gone.
 
 13
-00:00:25,760 --> 00:00:28,919
+00:00:28,160 --> 00:00:31,319
 From that moment until spring, nothing could reach
 
 14
-00:00:28,719 --> 00:00:29,399
+00:00:31,119 --> 00:00:31,799
 us.
 
 15
-00:00:29,559 --> 00:00:30,859
+00:00:31,959 --> 00:00:33,260
 Not for a sick friend.
 
 16
-00:00:31,219 --> 00:00:32,280
+00:00:33,619 --> 00:00:34,679
 Not for a fire.
 
 17
-00:00:32,659 --> 00:00:33,640
+00:00:35,059 --> 00:00:36,039
 Not for anything.
 
 18
-00:00:34,100 --> 00:00:36,380
+00:00:36,500 --> 00:00:38,780
 It isn't the snow that closes Antarctica.
 
 19
-00:00:36,840 --> 00:00:37,859
+00:00:39,240 --> 00:00:40,259
 It's the cold.
 
 20
-00:00:38,340 --> 00:00:40,880
+00:00:40,740 --> 00:00:43,280
 Get cold enough and jet fuel starts to
 
 21
-00:00:40,679 --> 00:00:41,820
+00:00:43,079 --> 00:00:44,219
 thicken like gel.
 
 22
-00:00:42,259 --> 00:00:45,380
+00:00:44,659 --> 00:00:47,780
 Below about minus fifty, the hydraulics stop being
 
 23
-00:00:45,179 --> 00:00:45,780
+00:00:47,579 --> 00:00:48,179
 safe.
 
 24
-00:00:46,179 --> 00:00:48,720
+00:00:48,579 --> 00:00:51,120
 So when the last flight leaves, the continent
 
 25
-00:00:48,520 --> 00:00:49,700
+00:00:50,920 --> 00:00:52,100
 shuts its door.
 
 26
-00:00:50,200 --> 00:00:52,660
+00:00:52,600 --> 00:00:55,060
 Two hundred and forty days until the next
 
 27
-00:00:52,460 --> 00:00:53,280
+00:00:54,859 --> 00:00:55,679
 one lands.
 
 28
-00:00:55,119 --> 00:00:56,060
+00:00:59,919 --> 00:01:00,859
 Thirteen people.
 
 29
-00:00:55,859 --> 00:00:57,220
+00:01:00,659 --> 00:01:02,020
 A doctor.
 
 30
-00:00:57,439 --> 00:00:58,100
+00:01:02,239 --> 00:01:02,899
 A cook.
 
 31
-00:00:58,479 --> 00:00:59,600
+00:01:03,279 --> 00:01:04,400
 A radio operator.
 
 32
-00:00:59,960 --> 00:01:00,920
+00:01:04,760 --> 00:01:05,719
 Two scientists.
 
 33
-00:01:01,280 --> 00:01:01,940
+00:01:06,079 --> 00:01:06,740
 A mechanic.
 
 34
-00:01:02,359 --> 00:01:04,359
+00:01:07,159 --> 00:01:09,159
 And six more I was still learning to
 
 35
-00:01:04,159 --> 00:01:04,600
+00:01:08,959 --> 00:01:09,400
 read.
 
 36
-00:01:05,079 --> 00:01:06,620
+00:01:09,879 --> 00:01:11,420
 We were our own hospital.
 
 37
-00:01:06,900 --> 00:01:08,100
+00:01:11,700 --> 00:01:12,900
 Our own fire brigade.
 
 38
-00:01:08,420 --> 00:01:09,680
+00:01:13,219 --> 00:01:14,480
 Our own power plant.
 
 39
-00:01:10,040 --> 00:01:12,299
+00:01:14,840 --> 00:01:17,099
 Fuel in tanks we were never allowed to
 
 40
-00:01:12,099 --> 00:01:12,960
+00:01:16,899 --> 00:01:17,760
 let run low.
 
 41
-00:01:13,219 --> 00:01:16,260
+00:01:18,019 --> 00:01:21,060
 Food for the whole winter, frozen and counted.
 
 42
-00:01:16,540 --> 00:01:19,280
+00:01:21,340 --> 00:01:24,079
 Water we made by melting snow, which costs
 
 43
-00:01:19,079 --> 00:01:21,960
+00:01:23,879 --> 00:01:26,760
 fuel, which is why nobody wasted a drop.
 
 44
-00:01:22,379 --> 00:01:24,060
+00:01:27,179 --> 00:01:28,859
 Three rules went up on the wall.
 
 45
-00:01:24,400 --> 00:01:24,859
+00:01:29,200 --> 00:01:29,659
 One:
 
 46
-00:01:25,319 --> 00:01:26,859
+00:01:30,119 --> 00:01:31,659
 nobody goes outside alone.
 
 47
-00:01:27,200 --> 00:01:29,540
+00:01:32,000 --> 00:01:34,340
 Two: fire drill every week.
 
 48
-00:01:29,840 --> 00:01:32,420
+00:01:34,640 --> 00:01:37,219
 Three: dinner together, every night.
 
 49
-00:01:32,659 --> 00:01:33,420
+00:01:37,459 --> 00:01:38,219
 No excuses.
 
 50
-00:01:33,959 --> 00:01:35,939
+00:01:38,759 --> 00:01:40,739
 The first rule was underlined twice.
 
 51
-00:01:36,439 --> 00:01:37,600
+00:01:41,239 --> 00:01:42,400
 I didn't ask why.
 
 52
-00:01:37,980 --> 00:01:38,859
+00:01:42,780 --> 00:01:43,659
 I should have.
 
 53
-00:01:39,420 --> 00:01:40,359
+00:01:44,219 --> 00:01:45,159
 Day 35,
 
 54
-00:01:40,780 --> 00:01:41,260
+00:01:47,980 --> 00:01:48,460
 the
 
 55
-00:01:43,540 --> 00:01:46,180
+00:01:50,740 --> 00:01:53,380
 sun touched the horizon and didn't come back
 
 56
-00:01:45,980 --> 00:01:46,480
+00:01:53,180 --> 00:01:53,680
 up.
 
 57
-00:01:46,700 --> 00:01:47,700
+00:01:53,900 --> 00:01:54,900
 Not for a night.
 
 58
-00:01:47,500 --> 00:01:49,200
+00:01:54,700 --> 00:01:56,400
 For four months.
 
 59
-00:01:49,680 --> 00:01:51,540
+00:01:56,880 --> 00:01:58,740
 Your body loses track of time.
 
 60
-00:01:51,980 --> 00:01:54,740
+00:01:59,180 --> 00:02:01,940
 I'd wake at 3 a.m., wide awake, and
 
 61
-00:01:54,540 --> 00:01:57,019
+00:02:01,740 --> 00:02:04,219
 fall asleep at noon over the generator log.
 
 62
-00:01:57,299 --> 00:02:00,100
+00:02:04,500 --> 00:02:07,300
 The doctor put bright lamps on timers, because
 
 63
-00:01:59,900 --> 00:02:02,159
+00:02:07,100 --> 00:02:09,359
 light was the only clock we had left.
 
 64
-00:02:02,519 --> 00:02:04,900
+00:02:09,719 --> 00:02:12,099
 That same day, I counted the boots by
 
 65
-00:02:04,700 --> 00:02:05,500
+00:02:11,900 --> 00:02:12,699
 the front door.
 
 66
-00:02:05,819 --> 00:02:08,379
+00:02:13,019 --> 00:02:15,579
 A habit from my first winter: count the
 
 67
-00:02:08,180 --> 00:02:09,899
+00:02:15,379 --> 00:02:17,099
 boots, and you know who's out.
 
 68
-00:02:10,360 --> 00:02:11,299
+00:02:17,560 --> 00:02:18,499
 Fourteen pairs.
 
 69
-00:02:11,719 --> 00:02:12,719
+00:02:18,919 --> 00:02:19,919
 I counted again.
 
 70
-00:02:13,099 --> 00:02:13,639
+00:02:20,299 --> 00:02:20,839
 Fourteen.
 
 71
-00:02:14,080 --> 00:02:15,000
+00:02:21,280 --> 00:02:22,199
 The cook shrugged.
 
 72
-00:02:14,800 --> 00:02:18,000
+00:02:22,000 --> 00:02:25,199
 "Someone left a spare pair last year." I
 
 73
-00:02:17,800 --> 00:02:19,199
+00:02:25,000 --> 00:02:26,399
 wrote it in the log anyway.
 
 74
-00:02:22,340 --> 00:02:25,060
-By day 48, the air outside was around
+00:02:29,539 --> 00:02:30,579
+By day 48,
 
 75
-00:02:24,860 --> 00:02:25,959
-minus sixty.
+00:02:33,239 --> 00:02:35,559
+the air outside was around minus sixty.
 
 76
-00:02:26,080 --> 00:02:28,179
+00:02:35,680 --> 00:02:37,779
 Your breath crackles as it freezes.
 
 77
-00:02:28,840 --> 00:02:30,560
+00:02:38,439 --> 00:02:40,159
 Bare metal can tear skin.
 
 78
-00:02:30,939 --> 00:02:34,759
+00:02:40,539 --> 00:02:44,359
 A five-minute job outside takes twenty, because every
 
 79
-00:02:34,560 --> 00:02:38,019
+00:02:44,159 --> 00:02:47,619
 layer, every glove, every zipper matters.
 
 80
-00:02:38,460 --> 00:02:40,939
+00:02:48,060 --> 00:02:50,539
 I checked the fuel level again and again.
 
 81
-00:02:41,400 --> 00:02:45,079
+00:02:51,000 --> 00:02:54,679
 Out here, fuel is heat, light and water.
 
 82
-00:02:45,599 --> 00:02:48,159
+00:02:55,199 --> 00:02:57,759
 It's the one thing that can end everything.
 
 83
-00:02:51,460 --> 00:02:54,339
-Day 55, the radio antenna went silent.
+00:03:01,060 --> 00:03:01,959
+Day 55,
 
 84
-00:02:54,819 --> 00:02:56,679
-Someone had to go out to the mast.
+00:03:04,759 --> 00:03:06,339
+the radio antenna went silent.
 
 85
-00:02:57,060 --> 00:02:58,579
-That someone was me.
+00:03:06,819 --> 00:03:08,679
+Someone had to go out to the mast.
 
 86
-00:02:58,960 --> 00:03:01,159
-The mechanic suited up and held the door
+00:03:09,060 --> 00:03:10,579
+That someone was me.
 
 87
-00:03:00,960 --> 00:03:01,879
-end of the line.
+00:03:10,960 --> 00:03:13,159
+The mechanic suited up and held the door
 
 88
-00:03:02,379 --> 00:03:02,979
-Rule one.
+00:03:12,960 --> 00:03:13,879
+end of the line.
 
 89
-00:03:03,340 --> 00:03:05,979
-Halfway there, the storm came out of nowhere.
+00:03:14,379 --> 00:03:14,979
+Rule one.
 
 90
-00:03:06,379 --> 00:03:08,780
-Within seconds I couldn't see my own hands.
+00:03:15,340 --> 00:03:17,979
+Halfway there, the storm came out of nowhere.
 
 91
-00:03:09,139 --> 00:03:10,219
-That's a whiteout.
+00:03:18,379 --> 00:03:20,780
+Within seconds I couldn't see my own hands.
 
 92
-00:03:10,639 --> 00:03:11,500
-No horizon.
+00:03:21,139 --> 00:03:22,219
+That's a whiteout.
 
 93
-00:03:11,759 --> 00:03:12,560
-No shadows.
+00:03:22,639 --> 00:03:23,500
+No horizon.
 
 94
-00:03:13,039 --> 00:03:14,719
-Nothing to tell up from down.
+00:03:23,759 --> 00:03:24,560
+No shadows.
 
 95
-00:03:15,280 --> 00:03:18,379
-Stations like ours run ropes between buildings, because
+00:03:25,039 --> 00:03:26,719
+Nothing to tell up from down.
 
 96
-00:03:18,180 --> 00:03:20,419
-people have gotten lost a few steps from
+00:03:27,280 --> 00:03:30,379
+Stations like ours run ropes between buildings, because
 
 97
-00:03:20,219 --> 00:03:21,019
-their own door.
+00:03:30,180 --> 00:03:32,419
+people have gotten lost a few steps from
 
 98
-00:03:21,360 --> 00:03:23,479
-I held the line with both hands and
+00:03:32,219 --> 00:03:33,019
+their own door.
 
 99
-00:03:23,280 --> 00:03:24,339
-walked by touch.
+00:03:33,360 --> 00:03:35,479
+I held the line with both hands and
 
 100
-00:03:24,879 --> 00:03:25,619
-Forty meters.
+00:03:35,280 --> 00:03:36,339
+walked by touch.
 
 101
-00:03:26,159 --> 00:03:27,619
-It took eleven minutes.
+00:03:36,879 --> 00:03:37,619
+Forty meters.
 
 102
-00:03:28,039 --> 00:03:30,119
-And somewhere in the middle, the rope went
+00:03:38,159 --> 00:03:39,619
+It took eleven minutes.
 
 103
-00:03:29,919 --> 00:03:30,479
-tight.
+00:03:40,039 --> 00:03:42,119
+And somewhere in the middle, the rope went
 
 104
-00:03:30,800 --> 00:03:33,139
-Like someone further along was holding it too.
+00:03:41,919 --> 00:03:42,479
+tight.
 
 105
-00:03:33,520 --> 00:03:35,399
-When I reached the mast, there was no
+00:03:42,800 --> 00:03:45,139
+Like someone further along was holding it too.
 
 106
-00:03:35,199 --> 00:03:35,839
-one there.
+00:03:45,520 --> 00:03:47,399
+When I reached the mast, there was no
 
 107
-00:03:35,639 --> 00:03:37,219
-I fixed the antenna.
+00:03:47,199 --> 00:03:47,839
+one there.
 
 108
-00:03:37,699 --> 00:03:39,439
-I didn't let go of that rope until
+00:03:47,639 --> 00:03:49,219
+I fixed the antenna.
 
 109
-00:03:39,240 --> 00:03:40,599
-my hand hit the door.
+00:03:49,699 --> 00:03:51,439
+I didn't let go of that rope until
 
 110
-00:03:41,280 --> 00:03:43,500
-Inside, the doctor looked at my face and
+00:03:51,240 --> 00:03:52,599
+my hand hit the door.
 
 111
-00:03:43,300 --> 00:03:44,359
-said one word.
+00:03:53,280 --> 00:03:55,500
+Inside, the doctor looked at my face and
 
 112
-00:03:45,000 --> 00:03:47,079
-"Frostnip." Cheeks and nose.
+00:03:55,300 --> 00:03:56,359
+said one word.
 
 113
-00:03:47,500 --> 00:03:48,280
-I was lucky.
+00:03:57,000 --> 00:03:59,079
+"Frostnip." Cheeks and nose.
 
 114
-00:03:48,599 --> 00:03:50,439
-I didn't tell anyone about the rope.
+00:03:59,500 --> 00:04:00,280
+I was lucky.
 
 115
-00:03:51,060 --> 00:03:52,060
-Day 71.
+00:04:00,599 --> 00:04:02,439
+I didn't tell anyone about the rope.
 
 116
-00:03:54,919 --> 00:03:57,219
-The alarm went off at 4:12 in the
+00:04:03,060 --> 00:04:04,060
+Day 71.
 
 117
-00:03:57,020 --> 00:03:57,479
-morning.
+00:04:09,319 --> 00:04:11,620
+The alarm went off at 4:12 in the
 
 118
-00:03:57,780 --> 00:03:58,519
-Not a drill.
+00:04:11,420 --> 00:04:11,879
+morning.
 
 119
-00:03:58,780 --> 00:04:00,719
-I smelled it before I saw it.
+00:04:12,180 --> 00:04:12,919
+Not a drill.
 
 120
-00:04:00,979 --> 00:04:02,179
-Smoke in the corridor.
+00:04:13,180 --> 00:04:15,120
+I smelled it before I saw it.
 
 121
-00:04:02,460 --> 00:04:03,579
-The generator room.
+00:04:15,379 --> 00:04:16,579
+Smoke in the corridor.
 
 122
-00:04:03,379 --> 00:04:06,219
-Fire is the deadliest thing that can happen
+00:04:16,860 --> 00:04:17,979
+The generator room.
 
 123
-00:04:06,020 --> 00:04:07,500
-on a station like this.
+00:04:17,779 --> 00:04:20,620
+Fire is the deadliest thing that can happen
 
 124
-00:04:07,840 --> 00:04:10,919
-Dry air, stored fuel, and nowhere to run
+00:04:20,420 --> 00:04:21,899
+on a station like this.
 
 125
-00:04:10,719 --> 00:04:11,959
-at minus sixty.
+00:04:22,240 --> 00:04:25,319
+Dry air, stored fuel, and nowhere to run
 
 126
-00:04:12,360 --> 00:04:14,919
-Stations keep their own fire teams, because there's
+00:04:25,120 --> 00:04:26,359
+at minus sixty.
 
 127
-00:04:14,719 --> 00:04:15,679
-no one to call.
+00:04:26,759 --> 00:04:29,319
+Stations keep their own fire teams, because there's
 
 128
-00:04:16,019 --> 00:04:17,399
-I grabbed the extinguisher.
+00:04:29,120 --> 00:04:30,079
+no one to call.
 
 129
-00:04:17,540 --> 00:04:19,000
-The mechanic sealed the door.
+00:04:30,419 --> 00:04:31,799
+I grabbed the extinguisher.
 
 130
-00:04:19,220 --> 00:04:20,719
-The doctor counted heads.
+00:04:31,939 --> 00:04:33,399
+The mechanic sealed the door.
 
 131
-00:04:21,120 --> 00:04:22,839
-Nine minutes, and it was out.
+00:04:33,620 --> 00:04:35,119
+The doctor counted heads.
 
 132
-00:04:23,160 --> 00:04:24,899
-The heat in the east wing was gone,
+00:04:35,519 --> 00:04:37,239
+Nine minutes, and it was out.
 
 133
-00:04:24,939 --> 00:04:27,079
-but all thirteen of us were inside.
+00:04:37,560 --> 00:04:39,299
+The heat in the east wing was gone,
 
 134
-00:04:27,420 --> 00:04:30,240
-I sat on the floor, shaking, and realized
+00:04:39,339 --> 00:04:41,479
+but all thirteen of us were inside.
 
 135
-00:04:30,040 --> 00:04:31,800
-nobody had run outside.
+00:04:41,819 --> 00:04:44,639
+I sat on the floor, shaking, and realized
 
 136
-00:04:31,600 --> 00:04:34,139
-Because someone had made us practice.
+00:04:44,439 --> 00:04:46,199
+nobody had run outside.
 
 137
-00:04:34,920 --> 00:04:36,060
-Day 104.
+00:04:46,000 --> 00:04:48,539
+Because someone had made us practice.
 
 138
-00:04:39,259 --> 00:04:41,399
-One of the scientists was doubled over in
+00:04:49,319 --> 00:04:50,459
+Day 104.
 
 139
-00:04:41,199 --> 00:04:41,839
-the kitchen.
+00:04:56,060 --> 00:04:58,199
+One of the scientists was doubled over in
 
 140
-00:04:42,120 --> 00:04:44,219
-The doctor pressed on his belly and went
+00:04:58,000 --> 00:04:58,639
+the kitchen.
 
 141
-00:04:44,019 --> 00:04:44,659
-quiet.
+00:04:58,920 --> 00:05:01,019
+The doctor pressed on his belly and went
 
 142
-00:04:45,079 --> 00:04:45,779
-Right side.
+00:05:00,819 --> 00:05:01,459
+quiet.
 
 143
-00:04:46,079 --> 00:04:47,639
-It could be appendicitis.
+00:05:01,879 --> 00:05:02,579
+Right side.
 
 144
-00:04:47,779 --> 00:04:48,800
-No evacuation.
+00:05:02,879 --> 00:05:04,439
+It could be appendicitis.
 
 145
-00:04:49,360 --> 00:04:50,259
-No hospital.
+00:05:04,579 --> 00:05:05,600
+No evacuation.
 
 146
-00:04:50,639 --> 00:04:53,399
-A doctor, a med kit, and a radio.
+00:05:06,160 --> 00:05:07,060
+No hospital.
 
 147
-00:04:53,800 --> 00:04:55,120
-It has happened before.
+00:05:07,439 --> 00:05:10,199
+A doctor, a med kit, and a radio.
 
 148
-00:04:55,439 --> 00:04:56,860
-In 1961,
+00:05:10,600 --> 00:05:11,920
+It has happened before.
 
 149
-00:04:57,360 --> 00:04:59,759
-the only doctor at a Soviet station in
+00:05:12,240 --> 00:05:13,660
+In 1961,
 
 150
-00:04:59,560 --> 00:05:00,360
-Antarctica,
+00:05:14,160 --> 00:05:16,560
+the only doctor at a Soviet station in
 
 151
-00:05:00,779 --> 00:05:03,599
-Leonid Rogozov, developed appendicitis.
+00:05:16,360 --> 00:05:17,160
+Antarctica,
 
 152
-00:05:03,920 --> 00:05:05,219
-No plane could come.
+00:05:17,579 --> 00:05:20,399
+Leonid Rogozov, developed appendicitis.
 
 153
-00:05:05,540 --> 00:05:08,339
-So he removed his own appendix, while his
+00:05:20,720 --> 00:05:22,019
+No plane could come.
 
 154
-00:05:08,139 --> 00:05:10,459
-colleagues held a mirror and passed him the
+00:05:22,340 --> 00:05:25,139
+So he removed his own appendix, while his
 
 155
-00:05:10,259 --> 00:05:10,860
-instruments.
+00:05:24,939 --> 00:05:27,259
+colleagues held a mirror and passed him the
 
 156
-00:05:11,379 --> 00:05:12,219
-He survived.
+00:05:27,060 --> 00:05:27,660
+instruments.
 
 157
-00:05:12,939 --> 00:05:16,079
-That night, antibiotics and rest held it back.
+00:05:28,180 --> 00:05:29,019
+He survived.
 
 158
-00:05:16,480 --> 00:05:17,879
-The doctor didn't sleep.
+00:05:29,740 --> 00:05:32,879
+That night, antibiotics and rest held it back.
 
 159
-00:05:18,399 --> 00:05:19,199
-Neither did I.
+00:05:33,280 --> 00:05:34,680
+The doctor didn't sleep.
 
 160
-00:05:19,600 --> 00:05:21,360
-By morning, the fever broke.
+00:05:35,199 --> 00:05:36,000
+Neither did I.
 
 161
-00:05:21,920 --> 00:05:23,699
-This time, we got lucky.
+00:05:36,400 --> 00:05:38,160
+By morning, the fever broke.
 
 162
-00:05:27,660 --> 00:05:30,259
-Day 126 was midwinter.
+00:05:38,720 --> 00:05:40,500
+This time, we got lucky.
 
 163
-00:05:30,579 --> 00:05:33,019
-The darkest night of the year, and the
+00:05:44,460 --> 00:05:45,579
+Day 126
 
 164
-00:05:32,819 --> 00:05:33,740
-halfway point.
+00:05:47,779 --> 00:05:49,459
+was midwinter.
 
 165
-00:05:34,139 --> 00:05:36,659
-Every station on the ice celebrates it.
+00:05:49,779 --> 00:05:52,219
+The darkest night of the year, and the
 
 166
-00:05:36,980 --> 00:05:37,860
-Tablecloths.
+00:05:52,019 --> 00:05:52,939
+halfway point.
 
 167
-00:05:38,040 --> 00:05:38,579
-Music.
+00:05:53,339 --> 00:05:55,859
+Every station on the ice celebrates it.
 
 168
-00:05:39,019 --> 00:05:40,699
-The cook even managed a cake.
+00:05:56,180 --> 00:05:57,060
+Tablecloths.
 
 169
-00:05:41,100 --> 00:05:43,899
-I sat down, looked around the table, and
+00:05:57,240 --> 00:05:57,779
+Music.
 
 170
-00:05:43,699 --> 00:05:44,620
-started counting.
+00:05:58,219 --> 00:05:59,899
+The cook even managed a cake.
 
 171
-00:05:45,060 --> 00:05:45,779
-Out of habit.
+00:06:00,300 --> 00:06:03,099
+I sat down, looked around the table, and
 
 172
-00:05:46,139 --> 00:05:47,339
-Fourteen plates.
+00:06:02,899 --> 00:06:03,819
+started counting.
 
 173
-00:05:47,980 --> 00:05:50,420
-"I always set one extra," the cook said,
+00:06:04,259 --> 00:06:04,979
+Out of habit.
 
 174
-00:05:50,620 --> 00:05:52,219
-smiling a little too quickly.
+00:06:05,339 --> 00:06:06,539
+Fourteen plates.
 
 175
-00:05:52,660 --> 00:05:54,259
-"Bad habit from my last winter."
+00:06:07,180 --> 00:06:09,620
+"I always set one extra," the cook said,
 
 176
-00:05:54,740 --> 00:05:56,019
-Nobody moved the plate.
+00:06:09,819 --> 00:06:11,419
+smiling a little too quickly.
 
 177
-00:05:56,379 --> 00:05:58,060
-At the end of the night, it was
+00:06:11,860 --> 00:06:13,459
+"Bad habit from my last winter."
 
 178
-00:05:57,860 --> 00:05:59,519
-the only one still full.
+00:06:13,939 --> 00:06:15,219
+Nobody moved the plate.
 
 179
-00:06:02,620 --> 00:06:03,899
-Day 140,
+00:06:15,579 --> 00:06:17,259
+At the end of the night, it was
 
 180
-00:06:04,319 --> 00:06:05,479
-the snow melter stopped.
+00:06:17,060 --> 00:06:18,719
+the only one still full.
 
 181
-00:06:05,939 --> 00:06:08,079
-The tank gauge said a third left.
+00:06:21,819 --> 00:06:23,099
+Day 140,
 
 182
-00:06:08,560 --> 00:06:10,639
-Here's the strange thing about Antarctica.
+00:06:25,920 --> 00:06:27,079
+the snow melter stopped.
 
 183
-00:06:10,959 --> 00:06:13,860
-You're surrounded by more frozen water than anywhere
+00:06:27,540 --> 00:06:29,680
+The tank gauge said a third left.
 
 184
-00:06:13,660 --> 00:06:16,000
-on Earth, and you still have to make
+00:06:30,160 --> 00:06:32,240
+Here's the strange thing about Antarctica.
 
 185
-00:06:15,800 --> 00:06:16,779
-every drop.
+00:06:32,560 --> 00:06:35,460
+You're surrounded by more frozen water than anywhere
 
 186
-00:06:17,220 --> 00:06:18,779
-Snow goes into the melter.
+00:06:35,260 --> 00:06:37,600
+on Earth, and you still have to make
 
 187
-00:06:18,980 --> 00:06:20,379
-The melter burns fuel.
+00:06:37,400 --> 00:06:38,379
+every drop.
 
 188
-00:06:20,860 --> 00:06:22,019
-Fuel is limited.
+00:06:38,820 --> 00:06:40,379
+Snow goes into the melter.
 
 189
-00:06:22,519 --> 00:06:25,079
-Water and fuel are the same resource with
+00:06:40,580 --> 00:06:41,980
+The melter burns fuel.
 
 190
-00:06:24,879 --> 00:06:26,180
-two different names.
+00:06:42,460 --> 00:06:43,620
+Fuel is limited.
 
 191
-00:06:26,480 --> 00:06:28,000
-A cracked heating element.
+00:06:44,120 --> 00:06:46,680
+Water and fuel are the same resource with
 
 192
-00:06:28,319 --> 00:06:30,740
-Nothing you can buy, nothing that can be
+00:06:46,480 --> 00:06:47,780
+two different names.
 
 193
-00:06:30,540 --> 00:06:31,219
-flown in.
+00:06:48,080 --> 00:06:49,600
+A cracked heating element.
 
 194
-00:06:31,500 --> 00:06:34,000
-I rebuilt it from spare parts and wire.
+00:06:49,920 --> 00:06:52,340
+Nothing you can buy, nothing that can be
 
 195
-00:06:34,420 --> 00:06:35,199
-Nine hours.
+00:06:52,140 --> 00:06:52,819
+flown in.
 
 196
-00:06:35,560 --> 00:06:37,240
-Three days with no showers.
+00:06:53,100 --> 00:06:55,600
+I rebuilt it from spare parts and wire.
 
 197
-00:06:37,720 --> 00:06:40,219
-When it finally hummed, the crew clapped.
+00:06:56,020 --> 00:06:56,800
+Nine hours.
 
 198
-00:06:40,600 --> 00:06:42,279
-Some of them looked at me the way
+00:06:57,160 --> 00:06:58,840
+Three days with no showers.
 
 199
-00:06:42,079 --> 00:06:43,319
-I looked at the doctor.
+00:06:59,320 --> 00:07:01,819
+When it finally hummed, the crew clapped.
 
 200
-00:06:47,240 --> 00:06:49,500
-Researchers have a name for what came next:
+00:07:02,200 --> 00:07:03,879
+Some of them looked at me the way
 
 201
-00:06:49,720 --> 00:06:51,300
-the third-quarter phenomenon.
+00:07:03,680 --> 00:07:04,920
+I looked at the doctor.
 
 202
-00:06:51,699 --> 00:06:54,379
-A dip in mood and patience somewhere past
+00:07:11,240 --> 00:07:13,500
+Researchers have a name for what came next:
 
 203
-00:06:54,180 --> 00:06:55,319
-the halfway point.
+00:07:13,720 --> 00:07:15,300
+the third-quarter phenomenon.
 
 204
-00:06:55,620 --> 00:06:57,000
-Not every study agrees.
+00:07:15,699 --> 00:07:18,379
+A dip in mood and patience somewhere past
 
 205
-00:06:57,500 --> 00:07:00,000
-Everyone who has wintered over knows the feeling.
+00:07:18,180 --> 00:07:19,319
+the halfway point.
 
 206
-00:07:00,480 --> 00:07:02,240
-Small things grew huge.
+00:07:19,620 --> 00:07:21,000
+Not every study agrees.
 
 207
-00:07:02,660 --> 00:07:04,420
-A man chewing too loud.
+00:07:21,500 --> 00:07:24,000
+Everyone who has wintered over knows the feeling.
 
 208
-00:07:04,699 --> 00:07:06,439
-Someone who never said good morning.
+00:07:24,480 --> 00:07:26,240
+Small things grew huge.
 
 209
-00:07:06,759 --> 00:07:09,620
-The last of the good coffee, gone, and
+00:07:26,660 --> 00:07:28,420
+A man chewing too loud.
 
 210
-00:07:09,420 --> 00:07:10,620
-the room went cold.
+00:07:28,699 --> 00:07:30,439
+Someone who never said good morning.
 
 211
-00:07:11,120 --> 00:07:12,300
-Dinner went silent.
+00:07:30,759 --> 00:07:33,620
+The last of the good coffee, gone, and
 
 212
-00:07:12,779 --> 00:07:15,620
-Thirteen people passing bowls without looking up.
+00:07:33,420 --> 00:07:34,620
+the room went cold.
 
 213
-00:07:15,620 --> 00:07:17,979
-I told myself it was only the dark.
+00:07:35,120 --> 00:07:36,300
+Dinner went silent.
 
 214
-00:07:18,740 --> 00:07:21,479
-Then I noticed my own handwriting in the
+00:07:36,779 --> 00:07:39,620
+Thirteen people passing bowls without looking up.
 
 215
-00:07:21,279 --> 00:07:22,699
-log getting smaller.
+00:07:39,620 --> 00:07:41,979
+I told myself it was only the dark.
 
 216
-00:07:23,250 --> 00:07:24,979
-Day 163.
+00:07:42,740 --> 00:07:45,479
+Then I noticed my own handwriting in the
 
 217
-00:07:28,980 --> 00:07:31,060
-Fourteen pairs of boots at the door.
+00:07:45,279 --> 00:07:46,699
+log getting smaller.
 
 218
-00:07:31,480 --> 00:07:32,959
-One pair was wet.
+00:07:47,250 --> 00:07:48,979
+Day 163.
 
 219
-00:07:33,500 --> 00:07:36,060
-Snow melted into a little pool under the
+00:07:52,980 --> 00:07:55,060
+Fourteen pairs of boots at the door.
 
 220
-00:07:35,860 --> 00:07:36,339
-toes.
+00:07:57,879 --> 00:07:59,359
+One pair was wet.
 
 221
-00:07:37,040 --> 00:07:38,300
-I checked the door log.
+00:07:59,899 --> 00:08:02,459
+Snow melted into a little pool under the
 
 222
-00:07:38,779 --> 00:07:39,959
-Nobody had gone out.
+00:08:02,259 --> 00:08:02,739
+toes.
 
 223
-00:07:40,379 --> 00:07:41,939
-I checked the airlock sensors.
+00:08:03,439 --> 00:08:04,699
+I checked the door log.
 
 224
-00:07:42,459 --> 00:07:43,439
-Nothing had opened.
+00:08:05,179 --> 00:08:06,359
+Nobody had gone out.
 
 225
-00:07:43,939 --> 00:07:45,779
-I asked around, carefully.
+00:08:06,779 --> 00:08:08,339
+I checked the airlock sensors.
 
 226
-00:07:46,459 --> 00:07:47,699
-Everyone said no.
+00:08:08,859 --> 00:08:09,839
+Nothing had opened.
 
 227
-00:07:48,160 --> 00:07:50,279
-The cook stared at those boots for a
+00:08:10,339 --> 00:08:12,179
+I asked around, carefully.
 
 228
-00:07:50,079 --> 00:07:50,939
-long time.
+00:08:12,859 --> 00:08:14,099
+Everyone said no.
 
 229
-00:07:51,500 --> 00:07:52,839
-"They were dry yesterday."
+00:08:14,560 --> 00:08:16,679
+The cook stared at those boots for a
 
 230
-00:07:53,600 --> 00:07:55,539
-That night I left a light on at
+00:08:16,479 --> 00:08:17,339
+long time.
 
 231
-00:07:55,339 --> 00:07:55,879
-the door.
+00:08:17,899 --> 00:08:19,239
+"They were dry yesterday."
 
 232
-00:07:56,339 --> 00:07:57,300
-I'm the engineer.
+00:08:20,000 --> 00:08:21,939
+That night I left a light on at
 
 233
-00:07:57,699 --> 00:08:00,120
-I told myself there's always a reason.
-
-234
-00:08:05,600 --> 00:08:06,719
-Day 188,
-
-235
-00:08:07,360 --> 00:08:08,360
-I stopped guessing.
-
-236
-00:08:08,860 --> 00:08:11,800
-We searched the station in pairs, with flashlights,
-
-237
-00:08:11,600 --> 00:08:13,439
-and nobody made a joke.
-
-238
-00:08:14,300 --> 00:08:14,500
-Dust.
-
-239
-00:08:14,899 --> 00:08:15,740
-Cold metal.
-
-240
-00:08:16,120 --> 00:08:17,219
-The hum of machines.
-
-241
-00:08:17,939 --> 00:08:18,379
-Nothing.
-
-242
-00:08:19,079 --> 00:08:21,219
-On the way back, I passed the sleeping
-
-243
-00:08:21,019 --> 00:08:21,599
-quarters.
-
-244
-00:08:22,240 --> 00:08:24,639
-Thirteen bunks, thirteen occupied.
-
-245
-00:08:25,079 --> 00:08:26,740
-And a fourteenth in the corner.
-
-246
-00:08:27,259 --> 00:08:28,219
-Always empty.
-
-247
-00:08:28,540 --> 00:08:29,420
-Always made.
-
-248
-00:08:30,040 --> 00:08:32,180
-Today the blanket was folded back.
-
-249
-00:08:32,500 --> 00:08:33,640
-I touched the pillow.
-
-250
-00:08:33,899 --> 00:08:34,820
-It was warm.
-
-251
-00:08:35,139 --> 00:08:37,520
-Then I heard it, from behind the wall.
-
-252
-00:08:38,259 --> 00:08:39,040
-Slow tapping.
-
-253
-00:08:39,480 --> 00:08:40,040
-Patient.
-
-254
-00:08:40,539 --> 00:08:41,700
-Like someone counting.
-
-255
-00:08:42,580 --> 00:08:43,480
-Day 200,
-
-256
-00:08:46,220 --> 00:08:47,400
-routine radio call.
-
-257
-00:08:47,820 --> 00:08:49,580
-"Station, confirm headcount."
-
-258
-00:08:50,080 --> 00:08:52,200
-"Thirteen," said our radio operator.
-
-259
-00:08:52,659 --> 00:08:53,620
-A long pause.
-
-260
-00:08:54,159 --> 00:08:54,900
-"Say again."
-
-261
-00:08:55,480 --> 00:08:56,100
-"Thirteen."
-
-262
-00:08:56,679 --> 00:08:57,860
-Then, calmly:
-
-263
-00:08:58,440 --> 00:09:01,000
-"Our records show fourteen wintering over."
-
-264
-00:09:01,620 --> 00:09:02,780
-Nobody said anything.
-
-265
-00:09:03,320 --> 00:09:05,200
-The cook got up and left the room.
-
-266
-00:09:08,620 --> 00:09:09,780
-Day 219,
-
-267
-00:09:10,340 --> 00:09:11,440
-the sun came back.
-
-268
-00:09:11,860 --> 00:09:13,879
-A thin line of light on the horizon,
-
-269
-00:09:13,679 --> 00:09:16,879
-and all thirteen of us outside in everything
-
-270
-00:09:16,679 --> 00:09:17,440
-we owned.
-
-271
-00:09:17,860 --> 00:09:18,759
-Someone cried.
-
-272
-00:09:19,299 --> 00:09:21,220
-That night, the cook told me.
-
-273
-00:09:21,440 --> 00:09:23,560
-Nine winters ago, he'd been here.
-
-274
-00:09:23,360 --> 00:09:24,700
-Fourteen of them.
-
-275
-00:09:25,000 --> 00:09:27,740
-In a storm, the antenna went silent, and
-
-276
-00:09:27,539 --> 00:09:29,640
-a young radio technician went out to fix
-
-277
-00:09:29,440 --> 00:09:30,020
-it.
-
-278
-00:09:30,019 --> 00:09:30,520
-Alone.
-
-279
-00:09:30,940 --> 00:09:32,360
-He didn't want to wake anyone.
-
-280
-00:09:32,740 --> 00:09:34,020
-He made it to the mast.
-
-281
-00:09:34,399 --> 00:09:36,780
-They knew, because the radio came back on.
-
-282
-00:09:37,139 --> 00:09:39,240
-He never made it the forty meters home.
-
-283
-00:09:39,500 --> 00:09:40,860
-They searched for days.
-
-284
-00:09:41,240 --> 00:09:42,360
-They never found him.
-
-285
-00:09:42,740 --> 00:09:45,280
-And because they never found him, nobody ever
-
-286
-00:09:45,080 --> 00:09:46,020
-signed him out.
-
-287
-00:09:46,299 --> 00:09:48,520
-On paper, he never left the ice.
-
-288
-00:09:49,000 --> 00:09:51,259
-"The boots by the door are his," the
-
-289
-00:09:51,059 --> 00:09:51,700
-cook said.
-
-290
-00:09:51,940 --> 00:09:54,280
-"I bring them every winter." He looked at
-
-291
-00:09:54,080 --> 00:09:54,780
-his hands.
-
-292
-00:09:55,240 --> 00:09:56,540
-"He counted his steps.
-
-293
-00:09:56,960 --> 00:09:57,640
-Always.
-
-294
-00:09:58,139 --> 00:09:58,759
-Out loud."
-
-295
-00:09:59,200 --> 00:10:00,040
-The tapping.
-
-296
-00:10:00,480 --> 00:10:01,820
-The rope going tight.
-
-297
-00:10:02,200 --> 00:10:04,180
-The rule underlined twice.
-
-298
-00:10:04,919 --> 00:10:06,300
-Day 240.
-
-299
-00:10:06,799 --> 00:10:07,240
-The
-
-300
-00:10:10,580 --> 00:10:13,220
-morning the first plane was due, I stopped
-
-301
-00:10:13,019 --> 00:10:13,840
-at the door.
-
-302
-00:10:14,120 --> 00:10:16,480
-In the snow, a few meters from the
-
-303
-00:10:16,279 --> 00:10:17,960
-step, there were footprints.
-
-304
-00:10:18,659 --> 00:10:19,300
-Deep ones.
-
-305
-00:10:19,720 --> 00:10:22,220
-They came in from the ice, straight to
-
-306
-00:10:22,019 --> 00:10:22,640
+00:08:21,739 --> 00:08:22,279
 the door.
 
+234
+00:08:22,739 --> 00:08:23,699
+I'm the engineer.
+
+235
+00:08:24,099 --> 00:08:26,519
+I told myself there's always a reason.
+
+236
+00:08:32,000 --> 00:08:33,120
+Day 188,
+
+237
+00:08:33,759 --> 00:08:34,760
+I stopped guessing.
+
+238
+00:08:37,659 --> 00:08:40,600
+We searched the station in pairs, with flashlights,
+
+239
+00:08:40,399 --> 00:08:42,240
+and nobody made a joke.
+
+240
+00:08:43,100 --> 00:08:43,300
+Dust.
+
+241
+00:08:43,699 --> 00:08:44,540
+Cold metal.
+
+242
+00:08:44,919 --> 00:08:46,019
+The hum of machines.
+
+243
+00:08:46,740 --> 00:08:47,180
+Nothing.
+
+244
+00:08:47,879 --> 00:08:50,019
+On the way back, I passed the sleeping
+
+245
+00:08:49,819 --> 00:08:50,399
+quarters.
+
+246
+00:08:51,039 --> 00:08:53,440
+Thirteen bunks, thirteen occupied.
+
+247
+00:08:53,879 --> 00:08:55,540
+And a fourteenth in the corner.
+
+248
+00:08:56,059 --> 00:08:57,019
+Always empty.
+
+249
+00:08:57,340 --> 00:08:58,220
+Always made.
+
+250
+00:08:58,840 --> 00:09:00,980
+Today the blanket was folded back.
+
+251
+00:09:01,299 --> 00:09:02,440
+I touched the pillow.
+
+252
+00:09:02,699 --> 00:09:03,620
+It was warm.
+
+253
+00:09:03,939 --> 00:09:06,320
+Then I heard it, from behind the wall.
+
+254
+00:09:07,059 --> 00:09:07,840
+Slow tapping.
+
+255
+00:09:08,279 --> 00:09:08,840
+Patient.
+
+256
+00:09:09,339 --> 00:09:10,500
+Like someone counting.
+
+257
+00:09:11,379 --> 00:09:12,279
+Day 200,
+
+258
+00:09:17,420 --> 00:09:18,600
+routine radio call.
+
+259
+00:09:19,020 --> 00:09:20,780
+"Station, confirm headcount."
+
+260
+00:09:21,280 --> 00:09:23,400
+"Thirteen," said our radio operator.
+
+261
+00:09:23,860 --> 00:09:24,820
+A long pause.
+
+262
+00:09:25,360 --> 00:09:26,100
+"Say again."
+
+263
+00:09:26,680 --> 00:09:27,300
+"Thirteen."
+
+264
+00:09:27,879 --> 00:09:29,060
+Then, calmly:
+
+265
+00:09:29,640 --> 00:09:32,200
+"Our records show fourteen wintering over."
+
+266
+00:09:32,820 --> 00:09:33,980
+Nobody said anything.
+
+267
+00:09:34,520 --> 00:09:36,400
+The cook got up and left the room.
+
+268
+00:09:39,820 --> 00:09:40,980
+Day 219,
+
+269
+00:09:43,940 --> 00:09:45,040
+the sun came back.
+
+270
+00:09:45,460 --> 00:09:47,480
+A thin line of light on the horizon,
+
+271
+00:09:47,279 --> 00:09:50,480
+and all thirteen of us outside in everything
+
+272
+00:09:50,279 --> 00:09:51,040
+we owned.
+
+273
+00:09:51,460 --> 00:09:52,360
+Someone cried.
+
+274
+00:09:52,899 --> 00:09:54,820
+That night, the cook told me.
+
+275
+00:09:55,040 --> 00:09:57,160
+Nine winters ago, he'd been here.
+
+276
+00:09:56,960 --> 00:09:58,300
+Fourteen of them.
+
+277
+00:09:58,600 --> 00:10:01,340
+In a storm, the antenna went silent, and
+
+278
+00:10:01,139 --> 00:10:03,240
+a young radio technician went out to fix
+
+279
+00:10:03,040 --> 00:10:03,620
+it.
+
+280
+00:10:03,620 --> 00:10:04,120
+Alone.
+
+281
+00:10:04,540 --> 00:10:05,960
+He didn't want to wake anyone.
+
+282
+00:10:06,340 --> 00:10:07,620
+He made it to the mast.
+
+283
+00:10:08,000 --> 00:10:10,380
+They knew, because the radio came back on.
+
+284
+00:10:10,740 --> 00:10:12,840
+He never made it the forty meters home.
+
+285
+00:10:13,100 --> 00:10:14,460
+They searched for days.
+
+286
+00:10:14,840 --> 00:10:15,960
+They never found him.
+
+287
+00:10:16,340 --> 00:10:18,880
+And because they never found him, nobody ever
+
+288
+00:10:18,680 --> 00:10:19,620
+signed him out.
+
+289
+00:10:19,899 --> 00:10:22,120
+On paper, he never left the ice.
+
+290
+00:10:22,600 --> 00:10:24,860
+"The boots by the door are his," the
+
+291
+00:10:24,659 --> 00:10:25,300
+cook said.
+
+292
+00:10:25,540 --> 00:10:27,880
+"I bring them every winter." He looked at
+
+293
+00:10:27,680 --> 00:10:28,380
+his hands.
+
+294
+00:10:28,840 --> 00:10:30,140
+"He counted his steps.
+
+295
+00:10:30,560 --> 00:10:31,240
+Always.
+
+296
+00:10:31,740 --> 00:10:32,360
+Out loud."
+
+297
+00:10:32,800 --> 00:10:33,640
+The tapping.
+
+298
+00:10:34,080 --> 00:10:35,420
+The rope going tight.
+
+299
+00:10:35,800 --> 00:10:37,780
+The rule underlined twice.
+
+300
+00:10:38,519 --> 00:10:39,900
+Day 240.
+
+301
+00:10:40,399 --> 00:10:40,840
+The
+
+302
+00:10:44,180 --> 00:10:46,820
+morning the first plane was due, I stopped
+
+303
+00:10:46,620 --> 00:10:47,440
+at the door.
+
+304
+00:10:47,720 --> 00:10:50,080
+In the snow, a few meters from the
+
+305
+00:10:49,879 --> 00:10:50,400
+step,
+
+306
+00:10:52,600 --> 00:10:53,960
+there were footprints.
+
 307
-00:10:23,120 --> 00:10:23,960
-None led away.
+00:10:54,659 --> 00:10:55,300
+Deep ones.
 
 308
-00:10:24,259 --> 00:10:25,580
-I counted the boots.
+00:10:55,720 --> 00:10:58,220
+They came in from the ice, straight to
 
 309
-00:10:25,840 --> 00:10:26,620
-Out loud.
+00:10:58,019 --> 00:10:58,640
+the door.
 
 310
-00:10:27,159 --> 00:10:28,140
-Fourteen pairs.
+00:10:59,120 --> 00:10:59,960
+None led away.
 
 311
-00:10:28,580 --> 00:10:29,379
-All dry.
+00:11:00,259 --> 00:11:01,580
+I counted the boots.
 
 312
-00:10:29,720 --> 00:10:32,660
-The fourteenth bunk was made, the blanket tight,
+00:11:01,840 --> 00:11:02,620
+Out loud.
 
 313
-00:10:32,980 --> 00:10:33,940
-the pillow cold.
+00:11:03,159 --> 00:11:04,140
+Fourteen pairs.
 
 314
-00:10:34,279 --> 00:10:35,800
-The tapping had stopped.
+00:11:04,580 --> 00:11:05,379
+All dry.
 
 315
-00:10:36,159 --> 00:10:38,820
-At breakfast, for the first time in nine
+00:11:05,720 --> 00:11:08,660
+The fourteenth bunk was made, the blanket tight,
 
 316
-00:10:38,620 --> 00:10:41,360
-winters, the cook set thirteen plates.
+00:11:08,980 --> 00:11:09,940
+the pillow cold.
 
 317
-00:10:41,700 --> 00:10:43,960
-The plane came in low over the ice.
+00:11:10,279 --> 00:11:11,800
+The tapping had stopped.
 
 318
-00:10:44,399 --> 00:10:46,400
-The pilot climbed down with his clipboard.
+00:11:12,159 --> 00:11:14,820
+At breakfast, for the first time in nine
 
 319
-00:10:46,899 --> 00:10:49,060
-"Headcount?" I looked back at the door.
+00:11:14,620 --> 00:11:17,360
+winters, the cook set thirteen plates.
 
 320
-00:10:49,460 --> 00:10:51,720
-"Thirteen of us stayed behind," I said.
+00:11:17,700 --> 00:11:19,960
+The plane came in low over the ice.
 
 321
-00:10:52,200 --> 00:10:53,320
+00:11:20,399 --> 00:11:22,400
+The pilot climbed down with his clipboard.
+
+322
+00:11:22,899 --> 00:11:25,060
+"Headcount?" I looked back at the door.
+
+323
+00:11:25,460 --> 00:11:27,720
+"Thirteen of us stayed behind," I said.
+
+324
+00:11:28,200 --> 00:11:29,320
 "Fourteen came home."
 

@@ -16,28 +16,28 @@ A winter-over story told by the station engineer: the last plane, a whiteout on 
 
 ⏱️ Chapters
 0:00 Cold open: thirteen of us
-0:14 The last plane
-0:55 The station and the three rules
-1:40 Day 35: Fourteen pairs of boots
-2:23 Day 48: Minus sixty
-2:52 Day 55: Whiteout
-3:54 Day 71: Fire
-4:39 Day 104: The doctor
-5:28 Day 126: Midwinter
-6:04 Day 140: Water
-6:47 Day 150: The third quarter
-7:31 Day 163: Wet boots
-8:08 Day 188: The fourteenth bunk
-8:46 Day 200: Headcount
-9:10 Day 219: The cook
-10:16 Day 240: The first plane
+0:14 The Last Plane
+0:57 The Station: Three rules
+1:45 Day 35: Fourteen pairs of boots
+2:30 Day 48: Minus sixty
+3:02 Day 55: Whiteout
+4:06 Day 71: Fire
+4:53 Day 104: The doctor
+5:45 Day 126: Midwinter
+6:23 Day 140: Water
+7:08 Day 150: The third quarter
+7:55 Day 163: Wet boots
+8:35 Day 188: The fourteenth bunk
+9:14 Day 200: Headcount
+9:41 Day 219: The cook
+10:50 Day 240: The first plane
 
 📚 Inspired by:
 • Leonid Rogozov's self-performed appendectomy at Novolazarevskaya Station, Antarctica, 1961
 • Research on the "third-quarter phenomenon" in isolated polar crews
 • Accounts of winter-over life, whiteouts and guide ropes at Antarctic stations
 
-📝 Fiction note: This is a fictional story inspired by real-world science and history. The station, crew and events are invented. Narration uses an AI-assisted voice. Visuals are AI-assisted animation.
+📝 Fiction note: This is a fictional story inspired by real-world science and history. The station, crew and events are invented. Narration uses an AI-assisted version of my own voice. Original music made for this video. Visuals are AI-assisted animation.
 
 #antarctica #mystery #survivalstory #animation #winterover
 ---
@@ -46,6 +46,7 @@ A winter-over story told by the station engineer: the last plane, a whiteout on 
 antarctica, antarctic winter, winter over, antarctic station, polar night, survival story, mystery story, scary story, animated story, whiteout, Leonid Rogozov, third quarter phenomenon, 240 days in antarctica
 
 ## Indstillinger i YouTube Studio
+- **Musik:** Original instrumental score genereret med ElevenLabs Music via Higgsfield (PLUS-abonnement, kommerciel brug)
 - **Miniaturebillede:** Støvlerne med "14?" (SUN_1 fra din tavle, eller lav et nyt ud fra billede S56 eller S17)
 - **Målgruppe:** Nej, den er ikke lavet til børn
 - **Playliste:** Day by Day (fra din kanalplan)
