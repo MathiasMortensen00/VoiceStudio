@@ -15,22 +15,22 @@ On day 200, the radio told us we were fourteen.
 A winter-over story told by the station engineer: the last plane, a whiteout on a forty-meter rope, a fire at four in the morning, a surgery that really happened in 1961, and the one thing he could never fix.
 
 ⏱️ Chapters
-0:00 Cold open: thirteen of us
-0:14 The Last Plane
-0:56 The Station: Thirteen people
-1:41 Day 35: Fourteen pairs of boots
-2:25 Day 48: Minus sixty
-2:56 Day 55: Whiteout
-3:56 Day 71: Fire
-4:42 Day 104: The doctor
-5:35 Day 126: Midwinter
-6:12 Day 140: Water
-6:57 Day 150: The third quarter
-7:35 Day 163: Wet boots
-8:18 Day 188: The fourteenth bunk
-8:56 Day 200: Headcount
-9:24 Day 219: The cook
-10:21 Day 240: The first plane
+0:00 Cold open
+0:15 The last plane
+0:54 The station
+1:42 Day 35: The boots
+2:26 Day 48: The cold
+2:57 Day 55: Whiteout
+4:01 Day 71: Fire
+4:48 Day 104: The doctor
+5:36 Day 126: Midwinter
+6:16 Day 140: Water
+7:00 Day 150: The third quarter
+7:39 Day 163: Wet boots
+8:14 Day 188: The fourteenth bunk
+8:55 Day 200: Headcount
+9:21 Day 219: The cook
+10:20 Day 240: The first plane
 
 📚 Inspired by:
 • Leonid Rogozov's self-performed appendectomy at Novolazarevskaya Station, Antarctica, 1961
