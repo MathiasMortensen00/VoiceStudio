@@ -5,7 +5,7 @@ w=json.load(open(S+'/words.json')); ch=json.load(open(S+'/chapters.json'))['card
 def ts(t): h,r=divmod(t,3600); m,s=divmod(r,60); return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s%1)*1000))%1000:03d}"
 g=[];cur=[]
 for k,x in enumerate(w):
-    if cur and len(' '.join(y['w'] for y in cur+[x]))>42: g.append(cur);cur=[]
+    if cur and len(' '.join(y['w'] for y in cur+[x]))>50: g.append(cur);cur=[]
     cur.append(x); gap=w[k+1]['s']-x['e'] if k+1<len(w) else 9
     if x['w'][-1:] in '.!?' or gap>0.5: g.append(cur);cur=[]
 if cur:g.append(cur)
