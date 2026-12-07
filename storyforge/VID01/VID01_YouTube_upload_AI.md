@@ -53,6 +53,8 @@ antarctica, antarctic winter, winter over, antarctic station, polar night, survi
 - **Ændret eller syntetisk indhold:** Vælg "Ja", fordi stemmen er AI-genereret
 - **Kategori:** Film og animation (eller Underholdning)
 - **Sprog:** Engelsk · **Undertekster:** brændt ind; upload også VID01_english_AI.srt, så YouTube kan oversætte
+- **Video:** 0_VIDEO_VID01_FINAL_v7.mp4 (12:23). Sidste replik slutter 12:05, outro 12:08–12:23
+- **Slutskærm:** Skabelon "1 video + Abonnér", 12:08–12:23. Video: "Bedste til seeren"
 - **Kommentarer:** Til. Fastgør en kommentar som: "Who do you think the fourteenth was? 👇"
 - **Udgiv:** Planlæg lørdag 12. dec kl. 17 (som på din tavle) og slå Test & Compare til
 
