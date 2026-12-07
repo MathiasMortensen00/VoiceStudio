@@ -49,7 +49,21 @@ Storyforge/
 7. Skriv til Claude: *"VID0X færdig"* (+ evt. hvad der skal være anderledes næste gang). Claude opdaterer status.
 
 ## Stil (fælles for hele serien)
-- **Figurer:** Flade 2D-tegneseriefigurer med 3D-skygge, tykke sorte konturer, stort rundt hoved, hvidt ansigt, store runde øjne og stor udtryksfuld mund. Inspireret af korte fortællervideoer, men med egne farver og figurer (ingen kopi).
+- **Figurer (valgt af ejeren 2026-12-07):** Tegneseriefigurer med tykke sorte konturer, hudfarvet ansigt, rigtigt hår, lille næse og store runde udtryksfulde øjne, sat ind i filmiske 3D-baggrunde. Ikke længere runde hvide hoveder. Blandet hold af mænd og kvinder.
+- **Higgsfield figurark (brug som `image_references`, nano_banana_2):**
+  | Figur | Køn | Job-id |
+  |---|---|---|
+  | Ingeniøren (fortæller, rød parka) | mand | b3ead28c-a689-43d1-8a15-2d17cdc98db5 |
+  | Kokken (gråt skæg, sennepsgul hue) | mand | 69741eaa-49a6-455d-9d7c-da6af0d79a1f |
+  | Lægen (knold, runde briller, kittel) | kvinde | 47955059-f81a-4251-8ce4-12ef5bfd0098 |
+  | Mekanikeren (gul hue, grøn kedeldragt) | kvinde | 4fc883bd-d7ad-4ab6-a470-ed44af17f206 |
+  | Radiooperatøren (rødt hår, headset, lilla hættetrøje) | kvinde | b5aeb443-6efd-4277-9d94-1278879b2ba6 |
+  | Piloten (flyverhue, overskæg) | mand | f48f7478-30e2-4d0a-a9fd-20a151403615 |
+  | Den unge radiotekniker (spøgelset) | mand | 9f5f77c9-928b-4ac8-9f0d-16c018edb1c9 |
+  | To forskere (orange parka m. briller ♂ / marineblå parka ♀) | par | a5543d9f-a728-4638-b5c0-78c894cfa186 |
+  | Resten af holdet (gruppeark) | blandet | 68bbc16a-2884-43d0-9aa1-35ed72e93ca4 |
+- **Easter eggs:** Hver video får små detaljer, der peger mod plottet og belønner dem, der ser igen (VID01: gammelt crew-foto med 14 personer, det 14. par støvler med reb, skikkelse på rebet i snestormen, silhuet med hovedtelefoner i røgen, hovedtelefoner ved den 14. tallerken, DOOR LOG OUT 0 / IN 1, tællestreger over den 14. køje). Skilte og regler, der nævnes i speaket, vises læsbart og skrives frem i takt med oplæsningen.
+- **Kapitelkort:** vises mens stemmen læser overskriften, uden pause, med glidende overgang.
 - **Baggrunde:** Lavet i FLUX.1 schnell i en filmisk 3D-look med volumetrisk lys, refleksioner og kontaktskygger. Altid uden mennesker, fordi figurerne sættes ind bagefter.
 - **VFX-pas:** Rim-light og light-wrap i scenens lysfarve, en kastet skygge der vender væk fra lyset, bloom, varme højlys med kølige skygger, vignet, filmkorn og 2.39:1-filmbjælker.
 - **Viral-greb:** Store undertekster ord for ord med nøgleord i gult, hurtigt zoom-ind på dramatiske øjeblikke (`PUNCH`) og en svag whoosh ved billedskift. Hver video starter med det mest mystiske billede og en hook-sætning inden for de første 3 sekunder (det skal stå i manuskriptet).
