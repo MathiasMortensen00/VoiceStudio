@@ -47,7 +47,7 @@ antarctica, antarctic winter, winter over, antarctic station, polar night, survi
 
 ## Indstillinger i YouTube Studio
 - **Musik:** Original instrumental score genereret med ElevenLabs Music via Higgsfield (PLUS-abonnement, kommerciel brug)
-- **Miniaturebillede:** Støvlerne med "14?" (SUN_1 fra din tavle, eller lav et nyt ud fra billede S56 eller S17)
+- **Miniaturebillede:** Thumbnail B (VALGT): den lange række støvler, fortælleren kigger ind. Thumbnail A bruges i Test & Compare
 - **Målgruppe:** Nej, den er ikke lavet til børn
 - **Playliste:** Day by Day (fra din kanalplan)
 - **Ændret eller syntetisk indhold:** Vælg "Ja", fordi stemmen er AI-genereret
