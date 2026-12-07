@@ -1,0 +1,25 @@
+import json,re
+S='/tmp/claude-0/-home-user-VoiceStudio/4172e61d-a76f-5fb8-8415-162b3012cd4d/scratchpad/vid01/render_v4'
+R='/home/user/VoiceStudio/storyforge/VID01'
+w=json.load(open(S+'/words.json')); ch=json.load(open(S+'/chapters.json'))['cards']
+def ts(t): h,r=divmod(t,3600); m,s=divmod(r,60); return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s%1)*1000))%1000:03d}"
+g=[];cur=[]
+for k,x in enumerate(w):
+    cur.append(x); gap=w[k+1]['s']-x['e'] if k+1<len(w) else 9
+    if len(' '.join(y['w'] for y in cur))>34 or x['w'][-1:] in '.!?' or gap>0.5: g.append(cur);cur=[]
+if cur:g.append(cur)
+out=[]
+for i,c in enumerate(g):
+    e=min(c[-1]['e']+0.3,g[i+1][0]['s']-0.02 if i+1<len(g) else 1e9)
+    out.append(f"{i+1}\n{ts(c[0]['s'])} --> {ts(e)}\n{' '.join(y['w'] for y in c)}\n")
+open(R+'/VID01_english_AI.srt','w').write('\n'.join(out))
+mm=lambda t: f"{int(t//60)}:{int(t%60):02d}"
+lines=["0:00 Cold open: thirteen of us"]
+for txt,t in ch:
+    t=re.sub(r'[\[\]]','',txt).strip().split(); 
+for txt,t in ch:
+    words=re.sub(r'[\[\]]','',txt).split()
+    if words[0]=='DAY': name=f"Day {words[1]}: "+' '.join(words[2:]).capitalize()
+    else: name=' '.join(words).title()
+    lines.append(f"{mm(t)} {name}")
+print('\n'.join(lines))
