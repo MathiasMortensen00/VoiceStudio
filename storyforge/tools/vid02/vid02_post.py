@@ -1,6 +1,6 @@
 # ASS (undertekster 3-5 ord, kapitelkort, dagtæller) + lydmiks (VO, musik pr. kapitel, SFX) + endelig mux m. 15s outro
 import json,re,subprocess,numpy as np,sys,os
-sys.path.insert(0,os.path.dirname(__file__)); from vid02_shots import CARDS
+sys.path.insert(0,os.path.dirname(__file__)); from vid02_shots import CARDS; from vid02_warp import W
 S='/tmp/claude-0/-home-user-VoiceStudio/4172e61d-a76f-5fb8-8415-162b3012cd4d/scratchpad/vid02'; B=S+'/build'; SR=48000
 A=json.load(open(B+'/align.json')); WD=[w for w in A['words'] if not w['head']]
 vo=np.fromfile(B+'/vo48.f32',np.float32); BODY=len(vo)/SR+0.8; OUT=15.0; END=BODY+OUT
@@ -75,7 +75,7 @@ def tile(x,n,xf=3.0):
         out[p:p+len(seg)]+=seg; p+=L-f
     return out
 mus=np.zeros(N,np.float32)
-PLAN=[(0,97.0,1),(103.7,195.0,2),(198.5,226.3,2),(226.3,296.5,3),(302.5,452.4,3),(452.4,512.4,4),(512.4,518.0,3),(528.5,541.5,3),(541.5,END,4)]
+PLAN=[(W(a),W(b) if b!=END else END,k) for a,b,k in [(0,97.0,1),(103.7,195.0,2),(198.5,226.3,2),(226.3,296.5,3),(302.5,452.4,3),(452.4,512.4,4),(512.4,518.0,3),(528.5,541.5,3),(541.5,END,4)]]
 for a,b,k in PLAN:
     i,j=int(a*SR),min(int(b*SR),N); x=tile(M[k],j-i)
     fi=int(1.2*SR); fo=int(1.5*SR); x[:fi]*=np.linspace(0,1,fi); x[-fo:]*=np.linspace(1,0,fo)
@@ -104,13 +104,13 @@ def hit(d=2.5):
 def click():
     n=int(0.05*SR); return (bp(rng.normal(0,1,n).astype(np.float32),2000,8000)*np.exp(-np.arange(n)/SR*120)*0.5).astype(np.float32)
 for t,_,_ in CARDS: put(t-0.35,whoosh(),0.9)
-for t in (158.5,298.0,351.0,408.5,521.3,583.4): put(t,scrape(),0.8)
+for t in (158.5,298.0,351.0,408.5,521.3,583.4): put(W(t),scrape(),0.8)
 kn=[w['s'] for w in WD if w['w'].startswith('Knock')]
 for t in kn: put(t-0.05,thump(),1.0)
 hitw=[w['s'] for w in WD if w['w'] in('Three','times.')]
-for t in (432.8,433.3,433.8): put(t,thump(f0=90),0.8)
-for t in (99.2,197.0,298.2,fourteen,521.3,583.1): put(t-0.05,hit(),0.7)
-for t in (139.6,193.4,296.9,402.7): put(t,click(),0.8)
+for t in (432.8,433.3,433.8): put(W(t),thump(f0=90),0.8)
+for t in (W(99.2),W(197.0),W(298.2),fourteen,W(521.3),W(583.1)): put(t-0.05,hit(),0.7)
+for t in (139.6,193.4,296.9,402.7): put(W(t),click(),0.8)
 rum=bp(rng.normal(0,1,int(6*SR)).astype(np.float32),25,160); rum*=np.minimum(1,np.linspace(0,6,len(rum)))*np.linspace(1,0,len(rum))**0.5; put(0,rum*1.2)
 # VO
 v=np.zeros(N,np.float32); v[:len(vo)]=vo

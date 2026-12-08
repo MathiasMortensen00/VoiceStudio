@@ -4,7 +4,8 @@ sys.path.insert(0,os.path.dirname(__file__)); from vid02_shots import SHOTS,CARD
 S='/tmp/claude-0/-home-user-VoiceStudio/4172e61d-a76f-5fb8-8415-162b3012cd4d/scratchpad/vid02'; B=S+'/build'
 W,H,FPS=1920,1080,30; XF=0.35; SR=48000
 vo=np.fromfile(B+'/vo48.f32',np.float32); TOTAL=len(vo)/SR+0.8
-TENSE=[(60,73),(139,160),(195,200),(267,303),(343,366),(402,460),(512,538)]
+from vid02_warp import W as TW
+TENSE=[(TW(a),TW(b)) for a,b in [(60,73),(139,160),(195,200),(267,303),(343,366),(402,460),(512,538)]]
 def thr(t): return 3.8 if any(a<=t<b for a,b in TENSE) else 5.8
 CLIP={'A01s':'anim/A01_seedance.mp4','A01':'anim/A01.mp4','A18':'anim/A18.mp4','A28':'anim/A28.mp4','A41':'anim/A41.mp4',
       'A50':'anim/A50.mp4','A66':'anim/A66.mp4','A80':'anim/A80.mp4','A92':'anim/A92.mp4'}

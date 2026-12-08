@@ -1,5 +1,5 @@
 # Shotliste VID-02: (start-tid i sek, kilde). Kilde 'S012' = billede, 'A18' = animation.
-SHOTS = [
+SHOTS_V1 = [
  (0.0,'A01s'),(5.0,'S012'),(7.3,'S002'),(9.5,'S015'),(11.8,'S004'),(15.8,'S005'),
  (20.2,'S006'),(27.3,'S007'),(32.5,'S008'),(38.6,'S009'),(42.5,'S010'),(46.6,'S011'),(52.0,'S012'),
  (55.5,'S013'),(60.4,'S014'),(63.0,'S015'),(65.7,'S016'),(69.0,'S017'),(73.4,'A18'),(79.3,'S018'),
@@ -25,9 +25,14 @@ SHOTS = [
  (576.9,'S100'),(583.1,'S101'),
 ]
 # Kapitelkort: (tid, linje1, linje2)
-CARDS=[(20.2,'DAY 0','SIX-FORTY'),(103.7,'DAY 1','CALL-OUT TIME'),(179.9,'DAY 3','COUNT AGAIN'),
+CARDS_V1=[(20.2,'DAY 0','SIX-FORTY'),(103.7,'DAY 1','CALL-OUT TIME'),(179.9,'DAY 3','COUNT AGAIN'),
  (226.3,'DAY 5','THE OTHER LIGHT'),(303.5,'DAY 8','THE LAST PIECE'),(402.6,'DAY 10','KNOCK'),(491.3,'DAY 14','THE LAST MARK')]
 NOPART={'S029','S009','S021','S022','S023','S048','S083','S084','S096','S097','S098','S099','S100','S101','S045','S069','S070','S059','S060'}
 # Lysløft (gamma) for for mørke billeder; tællebilleder holdes centreret (ingen panorering der skærer streger væk)
 BRIGHT={'S030':1.9,'S033':1.9,'S068':2.1,'S072':1.7,'S074':1.9,'S075':1.9,'S017':1.4,'S073':1.3,'S054':1.4,'S063':1.5}
 COUNT={'S018','S037','S055','S062','S087','S091','S020','S040','S038','S032'}
+
+# v2: tider følger den nye VO
+from vid02_warp import W
+SHOTS=[(round(W(t),2),s) for t,s in SHOTS_V1]
+CARDS=[(round(W(t),2),a,b) for t,a,b in CARDS_V1]
