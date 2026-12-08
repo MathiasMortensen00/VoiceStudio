@@ -72,9 +72,9 @@ Alle tre linker til den lange video (Relateret video = VID-02). Udgiv dem efter 
 
 | # | Fil | Udgiv | Titel | Hook på skærmen |
 |---|---|---|---|---|
-| 1 | `VID02_short_1_cave_dark.mp4` (39 s) | søn. 20. dec. kl. 17 | This Is What Real Darkness Feels Like #shorts | THIS IS WHAT REAL DARKNESS IS. |
-| 2 | `VID02_short_2_count_again.mp4` (48 s) | tirs. 22. dec. kl. 17 | You Made 3 Marks on the Wall. There Are 5. #shorts | YOU MADE 3 MARKS. THERE ARE 5. |
-| 3 | `VID02_short_3_the_diver.mp4` (43 s) | tors. 24. dec. kl. 17 | "How Long Do You Think You've Been Down Here?" #shorts | HOW LONG DO YOU THINK YOU'VE BEEN DOWN HERE? |
+| 1 | `VID02_short_1_cave_dark.mp4` (39 s) | tors. 10. dec. kl. 17 | This Is What Real Darkness Feels Like #shorts | THIS IS WHAT REAL DARKNESS IS. |
+| 2 | `VID02_short_2_count_again.mp4` (48 s) | lør. 12. dec. kl. 17 | You Made 3 Marks on the Wall. There Are 5. #shorts | YOU MADE 3 MARKS. THERE ARE 5. |
+| 3 | `VID02_short_3_the_diver.mp4` (43 s) | tirs. 15. dec. kl. 17 | "How Long Do You Think You've Been Down Here?" #shorts | HOW LONG DO YOU THINK YOU'VE BEEN DOWN HERE? |
 
 **Shorts-beskrivelse (samme til alle, skift første linje):**
 > Trapped in a flooded cave for 14 days. Full story on the channel ▶
