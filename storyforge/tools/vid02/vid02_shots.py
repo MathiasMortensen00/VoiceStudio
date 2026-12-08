@@ -25,7 +25,7 @@ SHOTS_V1 = [
  (576.9,'S100'),(583.1,'S101'),
 ]
 # Kapitelkort: (tid, linje1, linje2)
-CARDS_V1=[(20.2,'DAY 0','SIX-FORTY'),(103.7,'DAY 1','CALL-OUT TIME'),(179.9,'DAY 3','COUNT AGAIN'),
+CARDS_V1=[(20.2,'DAY 0','THE SOUND'),(103.7,'DAY 1','THE RULE'),(179.9,'DAY 3','COUNT AGAIN'),
  (226.3,'DAY 5','THE OTHER LIGHT'),(303.5,'DAY 8','THE LAST PIECE'),(402.6,'DAY 10','KNOCK'),(491.3,'DAY 14','THE LAST MARK')]
 NOPART={'S029','S009','S021','S022','S023','S048','S083','S084','S096','S097','S098','S099','S100','S101','S045','S069','S070','S059','S060'}
 # Lysløft (gamma) for for mørke billeder; tællebilleder holdes centreret (ingen panorering der skærer streger væk)
@@ -36,3 +36,12 @@ COUNT={'S018','S037','S055','S062','S087','S091','S020','S040','S038','S032'}
 from vid02_warp import W
 SHOTS=[(round(W(t),2),s) for t,s in SHOTS_V1]
 CARDS=[(round(W(t),2),a,b) for t,a,b in CARDS_V1]
+# Kapitelkort (og skiftet til kapitlets første billede) låses til VO'ens kapitelstart, 1,2 s før første ord
+import json as _j, os as _o
+_m='/tmp/claude-0/-home-user-VoiceStudio/4172e61d-a76f-5fb8-8415-162b3012cd4d/scratchpad/vid02/build/vo_meta.json'
+if _o.path.exists(_m):
+    _t=[x['t0'] for x in _j.load(open(_m))][1:]
+    if len(_t)==len(CARDS_V1):
+        _snap={old:round(t-1.2,2) for (old,_,_),t in zip(CARDS_V1,_t)}
+        CARDS=[(_snap[o],a,b) for o,a,b in CARDS_V1]
+        SHOTS=[(_snap.get(o,round(W(o),2)),s) for o,s in SHOTS_V1]

@@ -8,7 +8,7 @@ segs,_=wm.transcribe(a,language='en',word_timestamps=True,beam_size=5)
 H=[dict(w=w.word.strip(),s=w.start,e=w.end) for s in segs for w in s.words]
 json.dump(H,open(D+'/build/asr_final.json','w'))
 # manuskript-ord med linjenr
-t=open('/home/user/VoiceStudio/storyforge/VID02/VID02_manuskript_v3.txt').read()
+t=open('/home/user/VoiceStudio/storyforge/VID02/VID02_manuskript_v4.txt').read()
 t=t.replace("Ten sounds mild","Ten degrees sounds mild")
 S=[];L=[]
 for ln in [l.strip() for l in t.splitlines() if l.strip()]:
