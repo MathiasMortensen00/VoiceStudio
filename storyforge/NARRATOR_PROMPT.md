@@ -1,5 +1,7 @@
 # Narrator-prompt: What Happens Next
 
+Hører sammen med strategi-skill'en (`skills/what-happens-next-strategist/SKILL.md`) og `VIRAL_PLAYBOOK.md`: manuskriptet skrives efter viral-skabelonen dér og læses op med stemmen her.
+
 ## STANDARDSTEMME (låst af ejeren 2026-12-08, gælder indtil ejeren siger andet)
 Første gang brugt: VID-02 v3. Al oplæsning laves med præcis disse indstillinger.
 

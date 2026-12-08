@@ -10,14 +10,14 @@
 
 **Anbefaling:** Titel 1 som hovedtitel, titel 2 i Test & Compare. Titel 1 siger, hvor du er; thumbnailen "22?" stiller spørgsmålet. De gentager ikke hinanden.
 
-**Titelregler (kanalen fremover):** situation + tal ("14 Days") → én forkert detalje ("The Wall Kept Counting") → aldrig svaret i titlen. Maks ca. 60 tegn. Thumbnail-teksten tilføjer det næste spørgsmål i stedet for at gentage titlen. Løftet skal indfris inden for de første 30 sekunder.
+**Titelregler (kanalen fremover, opdateret efter konkurrentanalyse):** scenarie + varighed først, maks ca. 55 tegn, evt. kort krog bagefter; aldrig svaret i titlen. Thumbnail-teksten tilføjer det næste spørgsmål i stedet for at gentage titlen. Løftet skal indfris inden for de første 30 sekunder.
 
-### Næste videoer (låste ⭐-titler)
+### Næste videoer (titelformel scenarie + varighed, se VIRAL_PLAYBOOK.md)
 | Dato | Video | Titel | Thumbnail |
 |---|---|---|---|
-| 9/1 | VID-03 | The Power Went Out for 30 Days. Day 4 Is When People Changed. | DAY 4 |
-| 23/1 | VID-04 | Stuck on the Seafloor for 72 Hours. Then Someone Knocked. | KNOCK |
-| 6/2 | VID-05 | What If Every Power Grid Failed at Once? Hour 48 Is the Turning Point. | HOUR 48 |
+| 9/1 | VID-03 | 30 Days Without Power: Total Blackout Survival | DAY 4 |
+| 23/1 | VID-04 | Trapped in a Submarine for 72 Hours | 72:00 |
+| 6/2 | VID-05 | Lost at Sea: 60 Days on a Life Raft | DAY 41 |
 
 ## Thumbnail
 - **Hoved:** A, "22?" (hånd med stenstøv foran stregerne, én frisk hvid streg). Fil: `img/S102.png`
