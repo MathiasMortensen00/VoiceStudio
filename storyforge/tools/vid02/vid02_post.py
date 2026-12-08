@@ -57,7 +57,14 @@ open(B+'/subs.ass','w').write(hdr+'\n'.join(ev)+'\n'); print('ass',len(groups),'
 # ---------- LYD
 N=int(END*SR)
 def dec(f): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32).copy()
-M={k:dec(f'{S}/music/m{k}.mp3') for k in (1,2,3,4)}
+M={k:dec(f'{S}/music/m{k}.mp3') for k in (1,5,3,4)}
+M[2]=M.pop(5)
+def dip(x,lo=350,hi=3500,db=-7):
+    X=np.fft.rfft(x); f=np.fft.rfftfreq(len(x),1/SR); g=np.ones_like(f); m=(f>=lo)&(f<=hi); g[m]=10**(db/20); return np.fft.irfft(X*g,len(x)).astype(np.float32)
+def agc(x,win=1.5,amt=0.6):
+    e=np.sqrt(np.convolve(x**2,np.ones(int(win*SR))/int(win*SR),'same'))+1e-4; return (x/(e/np.median(e))**amt).astype(np.float32)
+M[3]=agc(M[3])
+for k in M: M[k]=dip(M[k])
 for k in M: M[k]=M[k]/ (np.sqrt(np.mean(M[k]**2))+1e-9)*0.05   # ens RMS
 def tile(x,n,xf=3.0):
     out=np.zeros(n,np.float32); p=0; L=len(x); f=int(xf*SR); r=np.linspace(0,1,f)
@@ -109,7 +116,7 @@ rum=bp(rng.normal(0,1,int(6*SR)).astype(np.float32),25,160); rum*=np.minimum(1,n
 v=np.zeros(N,np.float32); v[:len(vo)]=vo
 v*=0.25/np.percentile(np.abs(vo[np.abs(vo)>0.01]),99)
 # ducking af musik under stemme
-env=np.convolve(np.abs(v),np.ones(int(0.05*SR))/int(0.05*SR),'same'); duck=np.where(env>0.01,0.55,1.0).astype(np.float32)
+env=np.convolve(np.abs(v),np.ones(int(0.05*SR))/int(0.05*SR),'same'); duck=np.where(env>0.01,0.38,1.0).astype(np.float32)
 duck=np.convolve(duck,np.ones(int(0.4*SR))/int(0.4*SR),'same').astype(np.float32)
 mix=v+mus*duck*0.9+sfx*0.6
 mix=np.tanh(mix*1.1)/1.1*0.95

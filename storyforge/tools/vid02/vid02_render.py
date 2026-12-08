@@ -1,6 +1,6 @@
 # VID-02 render: Ken Burns + animationer + partikler (video), ASS (undertekster/kort/tæller), lyd (VO+musik+SFX), outro
 import json,os,subprocess,numpy as np,cv2,sys,re
-sys.path.insert(0,os.path.dirname(__file__)); from vid02_shots import SHOTS,CARDS,NOPART
+sys.path.insert(0,os.path.dirname(__file__)); from vid02_shots import SHOTS,CARDS,NOPART,BRIGHT,COUNT
 S='/tmp/claude-0/-home-user-VoiceStudio/4172e61d-a76f-5fb8-8415-162b3012cd4d/scratchpad/vid02'; B=S+'/build'
 W,H,FPS=1920,1080,30; XF=0.35; SR=48000
 vo=np.fromfile(B+'/vo48.f32',np.float32); TOTAL=len(vo)/SR+0.8
@@ -25,6 +25,8 @@ for (t0,src),(t1,_) in zip(raw,raw[1:]):
         a=t0+(t1-t0)*k/segs; b=t0+(t1-t0)*(k+1)/segs
         kind='punch' if (src in PUNCH and k==0) else MOVES[mv%4]; mv+=1
         if k>0: kind=['in','punchin2','out','right'][k%4]
+        if src in COUNT and kind not in('punch',): kind=['out','in'][k%2]
+        if src=='S101': kind='nails'
         shots.append(dict(t0=a,t1=b,src=src,kind=kind,sub=k))
 print(len(shots),'shots',round(TOTAL,1),flush=True)
 json.dump(shots,open(B+'/shots.json','w'))
@@ -32,7 +34,10 @@ cache={}
 def load(src):
     if src not in cache:
         if len(cache)>16: cache.pop(next(iter(cache)))
-        im=cv2.imread(S+'/img/'+src+'.png'); cache[src]=cv2.resize(im,(W,H),interpolation=cv2.INTER_CUBIC)
+        im=cv2.imread(S+'/img/'+src+'.png')
+        if src in BRIGHT:
+            g=BRIGHT[src]; lut=np.clip(255*((np.arange(256)/255)**(1/g)),0,255).astype(np.uint8); im=cv2.LUT(im,lut)
+        cache[src]=cv2.resize(im,(W,H),interpolation=cv2.INTER_CUBIC)
     return cache[src]
 vcache={}
 def vframe(src,t):
@@ -56,6 +61,7 @@ def render(sh,t):
     if sh['src']=='S029': return im
     if k=='hold': z=1.0+0.05*u
     elif k=='punch': z=1+0.14*(1-(1-min(max(t-sh['t0'],0)/0.6,1))**3)+0.05*u
+    elif k=='nails': z=1.0+0.45*ease(u); cx,cy=0.5,0.78
     elif k=='punchin2': z=1.16+0.05*u; cx,cy=0.42,0.45
     elif k=='in': z=1+0.10*u
     elif k=='out': z=1.10-0.10*u
