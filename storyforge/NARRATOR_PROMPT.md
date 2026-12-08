@@ -11,9 +11,9 @@ Første gang brugt: VID-02 v3. Al oplæsning laves med præcis disse indstilling
 | `format` / `sample_rate` | `wav` / `48000` |
 | Pris | cirka 1,5 cr pr. 290 tegn (≈ 50 cr for et manuskript på 9.500 tegn). Spørg altid før forbrug |
 
-**voice_style v3 (kopiér ordret, flettet med ejerens Master Voice Prompt 2026-12-08):**
+**voice_style v3 (kopiér ordret, 493 tegn; Seed Audio tillader højst 500 tegn i voice_style):**
 ```
-One real person telling one listener a true, unsettling story late at night, close and warm, in his own natural Danish-accented English. Keep the reference voice exactly as it is; never British, Scottish, Irish or American. Restraint above all: ordinary moments sound ordinary, frightening details are said quietly and matter-of-factly, fear gets quieter, never louder. One continuous telling that flows from sentence to sentence; commas are tiny breaths, full stops are short breaths, no dramatic gaps. Pace follows the story: steady in description, a little tighter as tension builds, slightly slower on a reveal. Gentle weight on one key word, numbers said clearly. Dialogue is a small shift in energy, never a character voice. Complete thoughts end with a calm falling tone, never rising. Crisp consonants, clear word endings. Only the final line slows slightly. No presenter energy, no trailer voice, no whispering.
+One person telling one listener a true, unsettling story, close and warm, in his own Danish-accented English; keep the reference voice exactly. Restraint: ordinary moments plain, scary details said quietly, fear quieter, never louder. One flowing telling; commas tiny breaths, full stops short breaths, no dramatic gaps. Slightly tighter as tension builds, slightly slower on reveals. Dialogue a small energy shift, no character voices. Calm falling endings. Crisp diction. No presenter voice.
 ```
 
 v1 (brugt på VID-02; fallback hvis v3 lyder dårligere i A/B-test):
