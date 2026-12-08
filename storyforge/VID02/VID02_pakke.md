@@ -1,6 +1,6 @@
 # VID-02: Trapped in a Cave 14 Days (pakke v1)
 
-Manuskript: `VID02_manuskript_v1.txt`. Det er 1.483 ord, cirka 10–11 min med pauser. Det er skrevet i du-form og nutid.
+Manuskript: `VID02_manuskript_v2.txt` (efter gennemlæsning som seer). Det er 1.668 ord, cirka 11–12 min med pauser. Det er skrevet i du-form og nutid.
 
 ## Tjek mod de 13 punkter fra VID-01
 | # | Punkt | Sådan løser VID-02 det |
