@@ -66,6 +66,7 @@ fordi kanalens historier er mørke thrillere fortalt i du-form.
 | Én tanke, ét åndedræt | Bind sammen med komma eller tankestreg i stedet for punktum ("Scratches in the wall, short lines, in groups of five.") |
 | Ord der skal hænge | Tankestreg før ordet ("two energy bars, and a friend with a broken ankle") eller ordet sidst i sætningen |
 | Afsløring | Egen kort sætning; pausen lægges i klipningen |
+| Tidspunkter | Skrives ud i ord uden punktummer og bindestreg: "six forty PM", "eight PM", "seven AM". Aldrig "6:40 p.m." eller "six-forty p.m." (motoren pauser ved hvert punktum og læser "p … m") |
 | Undgå | Ellipser ("...") og mange korte punktummer i træk: motoren giver dem alle samme lange pause |
 
 ## Pauser i klipningen (måles med ordtider og justeres automatisk)
