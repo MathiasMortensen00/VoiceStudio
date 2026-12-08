@@ -1,7 +1,7 @@
 # VID-02 · YouTube-upload (kopiér felt for felt)
 
 **Video:** `0_VIDEO_VID02_FINAL_v3.mp4` (11:12). Sidste replik slutter cirka 10:57, outro fra 10:57 til 11:12.
-**Udgiv:** lørdag 19. dec. kl. 17:00 (planlæg, ikke "offentlig nu").
+**Udgiv:** tirsdag 8. dec. kl. 17:00 (ejerens valg). Shorts: 10/12, 12/12, 15/12 kl. 17.
 
 ## Titel (vælg én, test to i Test & Compare)
 1. **Trapped in a Cave for 14 Days. The Wall Kept Counting.** ← hovedtitel
