@@ -1,12 +1,12 @@
-# 3 Shorts (1080x1920) ud af VID-02 v2: blurret baggrund, 4:3-udsnit, store undertekster, hook øverst, slutkort.
+# 3 Shorts (1080x1920) ud af VID-02 v3: blurret baggrund, 4:3-udsnit, store undertekster, hook øverst, slutkort.
 import json,subprocess,os,re
 S='/tmp/claude-0/-home-user-VoiceStudio/4172e61d-a76f-5fb8-8415-162b3012cd4d/scratchpad/vid02'; B=S+'/build'; O=S+'/shorts'
 os.makedirs(O,exist_ok=True)
 W,H=1920,1080
 words=[w for w in json.load(open(B+'/align.json'))['words'] if not w['head']]
-CLIPS=[('1_cave_dark',165.0,197.7,"THIS IS WHAT\\NREAL DARKNESS IS."),
-       ('2_count_again',221.5,265.5,"YOU MADE 3 MARKS.\\NTHERE ARE 5."),
-       ('3_the_diver',540.2,584.2,"HOW LONG DO YOU THINK\\NYOU'VE BEEN DOWN HERE?")]
+CLIPS=[('1_cave_dark',150.6,186.4,"THIS IS WHAT\\NREAL DARKNESS IS."),
+       ('2_count_again',208.7,253.7,"YOU MADE 3 MARKS.\\NTHERE ARE 5."),
+       ('3_the_diver',512.9,553.0,"HOW LONG DO YOU THINK\\NYOU'VE BEEN DOWN HERE?")]
 def ts(t): t=max(t,0); return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
 FG_Y=440; FG_H=810
 def groups(ws):
@@ -51,7 +51,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         f"[s2]crop={cw}:{H},scale=1080:{FG_H}[fg];"
         f"[bg][fg]overlay=0:{FG_Y},subtitles={O}/{name}.ass,fade=t=in:st=0:d=0.25[v];"
         f"[1:a]atrim={a}:{b+END},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.15,afade=t=out:st={b-a}:d=0.4,apad=whole_dur={D}[a]")
-    subprocess.run(['ffmpeg','-v','error','-y','-i',B+'/video.mp4','-i',S+'/0_VIDEO_VID02_FINAL_v2.mp4','-filter_complex',fc,'-map','[v]','-map','[a]',
+    subprocess.run(['ffmpeg','-v','error','-y','-i',B+'/video.mp4','-i',S+'/0_VIDEO_VID02_FINAL_v3.mp4','-filter_complex',fc,'-map','[v]','-map','[a]',
         '-c:v','libx264','-preset','medium','-crf','19','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','192k','-movflags','+faststart',
         f"{O}/VID02_short_{name}.mp4"],check=True)
     print(name,round(D,1),'s',flush=True)
