@@ -22,5 +22,8 @@ Du-form · noget mærkeligt før 0:45 · højst 90 sek. uden nyt mysteriespor ·
 9. **Undertekster:** store, 3–5 ord ad gangen, aldrig halvt gennemsigtige. Kun tal og navne i orange.
 10. **Billedvinkler:** skift mellem nærbillede, ryggen til, silhuet og point-of-view. I du-form ses "du" sjældent forfra.
 
+## Stemme (låst 2026-12-08)
+Al oplæsning: Seed Audio 1.5 med ejerens stemme, ét stykke pr. kapitel, ingen klokkeslæt eller årstal i teksten, let pauseklip. Præcise indstillinger i `NARRATOR_PROMPT.md` → STANDARDSTEMME. Skift kun når ejeren beder om det.
+
 ## Shorts
 3 Shorts per video, planlagt allerede i manuskriptet (scener på under 60 sek.). Hver har sin egen hook. Meta-versioner laves med andre hooks.

@@ -1,4 +1,34 @@
-# Narrator-prompt: What Happens Next (v2, flettet med ejerens fortællerprompt 2026-12-08)
+# Narrator-prompt: What Happens Next
+
+## STANDARDSTEMME (låst af ejeren 2026-12-08, gælder indtil ejeren siger andet)
+Første gang brugt: VID-02 v3. Al oplæsning laves med præcis disse indstillinger.
+
+| Felt | Værdi |
+|---|---|
+| Model | Higgsfield `seed_audio_1_5` (Seed Audio 1.5) |
+| Stemme | `voice_type: element`, `voice_id: 09dfdb54-a47c-4c8a-8de6-dfe1dba25c85` (ejerens egen stemme) |
+| `speech_rate` | `10` |
+| `format` / `sample_rate` | `wav` / `48000` |
+| Pris | cirka 1,5 cr pr. 290 tegn (≈ 50 cr for et manuskript på 9.500 tegn). Spørg altid før forbrug |
+
+**voice_style (kopiér ordret):**
+```
+An experienced storyteller reading a book aloud to one listener, close and warm, in his own natural Danish-accented English. Keep a steady, natural conversational pace that flows from sentence to sentence like one continuous telling. Commas are tiny breaths and full stops are short breaths; no long dramatic pauses. Sentences end with a calm falling tone, never rising. Gentle emphasis on the key word. Only the very last line may slow down slightly. Crisp, clear diction.
+```
+
+**Arbejdsgang** (script: `tools/vid02/vid02_vo_seed.py`):
+1. Ét kald pr. kapitel (cold open + hvert kapitel i ét stykke). Del aldrig et kapitel op.
+2. Hvert kapitel åbner med en fortællende linje, der leder ind i det ("By the third day, your body has forgotten what time it is."), ikke en tør overskrift. Kortet på skærmen ("DAY 3 / COUNT AGAIN") lægges 1,2 s før.
+3. Ingen klokkeslæt eller årstal i oplæsningen: skriv dem som fortælling ("just before seven that evening", "Sunday evening", "a few years ago", "back in the sixties"). Tal skrives med ord ("twenty one", ikke "21" eller "twenty-one").
+4. Let pauseklip: kun stilhed over 0,6 s kortes til 0,45 s. Afsløringer undtages og må hænge (0,6–1,1 s).
+5. Crisp-kæden `tools/vid02/vid02_crisp.sh`, derefter mix til cirka -15 LUFS.
+6. QC med talegenkendelse mod manuskriptet før klipning.
+
+Fravalgt: MiniMax (for jævne, hakkede pauser), ElevenLabs v2 (skotsk accent), ElevenLabs v4 og Seed Speech (stemmen er ikke klargjort: "Reference element is not ready"), Qwen (for kort instruktionsfelt).
+
+---
+
+## Baggrund: fortællerprompten (v2, flettet med ejerens fortællerprompt 2026-12-08)
 
 Gælder alle videoer. Bruges på to måder:
 1. **Som instruktion** til stemmemotorer/værktøjer, der tager en stil- eller instruktionsprompt.
