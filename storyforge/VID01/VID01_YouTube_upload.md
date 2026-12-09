@@ -60,4 +60,4 @@ antarctica, antarctic winter, winter over, antarctic station, polar night, survi
 - [ ] Har du set hele videoen igennem?
 - [ ] Står kapitlerne i beskrivelsen? Det første skal være 0:00, ellers virker de ikke
 - [ ] Er der musik? Brug kun licenseret musik (fx YouTube Audio Library)
-- [ ] Er kanalnavnet på plads? Det er en åben beslutning på din tavle
+- [x] Kanalnavn: What Happens Next, håndtag @whathappensnext_YTtv (sat 9/12)
