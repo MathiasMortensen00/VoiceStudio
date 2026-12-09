@@ -8,11 +8,11 @@
 3. Total Blackout: 30 Days on the Sixth Floor ← Test & Compare
 
 ## Thumbnail
-- **Tekst:** `DAY 4` (stor, hvid, gul kant). Variant B: `46 GAL`.
-- **Motiv:** Mørk lejlighedsblok om natten, alle vinduer sorte, ét varmt gult vindue på 5. etage. I forgrunden en silhuet på en balkon med en lommelygte. Orange hedeskær over skylinen.
-- **Komposition:** Det tændte vindue i det gyldne snit til højre, tekst øverst til venstre, høj kontrast, læsbart i 120 px.
-- **Billedprompt (GPT Image 2.6, 16:9):**
-  > Cinematic night photo of a tall city apartment block during a total blackout in a summer heat wave, every window black except one warm yellow lamp-lit window on the fifth floor, a lone silhouette on a sixth-floor balcony holding a small flashlight in the foreground, faint orange heat haze over a dark skyline, deep blue shadows, high contrast, empty space top left for text, 16:9, no text
+Filer: `VID03_thumbnail_A.jpg`, `_B.jpg`, `_C.jpg` (1280×720). Kør alle tre i Test & Compare.
+- **A (hoved):** `DAY 4`. Gården om natten, ét tændt vindue på 5. sal, fortælleren på altanen med lommelygte.
+- **B:** `46 GAL`. Badekarret fyldt til randen i lyset fra en lommelygte på gulvet.
+- **C:** `LIE?`. Dev rækker den tomme dunk frem, børnene kigger frem bag ham (spiller på dilemmaet i beskrivelsen).
+- Stil: samme 2D-illustration som videoen, hvid tekst med gul kant, læsbar i 120 px. Tekst lagt på bagefter, ikke genereret.
 
 ## Beskrivelse
 ```
@@ -24,23 +24,23 @@ Would you have lied to Dev about the water? Tell me below 👇
 
 Chapters
 0:00 If the power goes out
-0:36 Hour 0: The hum stops
-1:19 Hour 1: Forty six gallons
-2:23 Hour 6: Three rules
-3:48 Day 2: Static
-5:18 Day 4: The people change
-6:48 Day 7: The woman upstairs
-8:43 Day 12: The generator
-10:21 Day 16: The plan
-12:19 Day 19: The storm
-13:26 Day 25: The fifth floor
-14:50 Day 30: The lights
+0:32 Hour 0: The hum stops
+1:12 Hour 1: Forty six gallons
+2:19 Hour 6: Three rules
+3:51 Day 2: Static
+5:41 Day 4: The people change
+7:14 Day 7: The woman upstairs
+9:07 Day 12: The generator
+10:44 Day 16: The plan
+12:39 Day 19: The storm
+13:41 Day 25: The fifth floor
+15:17 Day 30: The lights
 
 Fiction inspired by real blackouts and heat waves. Survival facts checked against CDC, FEMA and CPSC guidance. AI-assisted voice and visuals.
 
 #survival #blackout #heatwave #whathappensnext #storytime
 ```
-> Kapiteltiderne er skøn ud fra ordantal. Ret dem efter den færdige klipning.
+> Kapiteltiderne er målt i den færdige video (v1, 16:29).
 
 ## Tags
 power outage survival, blackout survival, 30 days without power, heat wave survival, total blackout, grid down, survival story, what would you do, emergency water, survival simulation
