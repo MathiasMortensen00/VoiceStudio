@@ -34,6 +34,13 @@ Kilder (hele tekstningen + metadata læst):
 
 Bemærk tidsreglen: tidspunkter skrives stadig med ord ("every night at nine", "six fourteen in the morning"), aldrig "9:00 p.m.". Et fast ritual-tidspunkt er tilladt, fordi det er et genkendeligt motiv.
 
+## Fastholdelse er ufravigelig (ejerens hårde regel, 2026-12-09)
+Gælder hver video og tjekkes før stemmen optages. Et manuskript, der fejler ét punkt, går ikke i produktion.
+1. **Løftet indfries inden for 30 sekunder.** Det titlen og thumbnailen lover (scenariet, varigheden, thumbnail-ordet), skal være sagt højt inden 0:30, cirka de første 75 ord.
+2. **Mysteriet trappes op hver gang det vises.** Én ny, konkret ændring pr. optræden (længere, nærmere, et nyt objekt, en ny regel brudt). Aldrig samme beat to gange, aldrig forklaret helt.
+3. **Hvert kapitel har en krise.** Et konkret problem med en pris (vand, helbred, et menneske, en regel). Rene stemnings- eller lagerkapitler er ikke tilladt; lager og regler skal presses af en trussel.
+4. **Tjek:** før produktion skrives en tabel i manuskriptmappen: kapitel → krise → mysterietrin → tæller. Tomme felter = omskrivning.
+
 ## Manuskriptskabelon (12–17 min)
 1. **Cold open (0:00–0:25):** fare + tal + 3 wow-fakta + mysteriets løfte ("…until one night it wasn't knocking anymore").
 2. **Hour/Day 0:** almindelig start, katastrofen rammer, første "Don't."-regel.
