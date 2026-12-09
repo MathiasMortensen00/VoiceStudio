@@ -4,8 +4,8 @@
 **Udgiv:** tirsdag 8. dec. kl. 17:00 (ejerens valg). Shorts: 10/12, 12/12, 15/12 kl. 17.
 
 ## Titel (vælg én, test to i Test & Compare)
-1. **Trapped in a Cave for 14 Days. The Wall Kept Counting.** ← hovedtitel
-2. Someone Counted to 22 in the Dark. We Were Only 21. ← Test & Compare
+1. **Trapped in a Cave for 14 Days** ← hovedtitel (skiftet 9/12; thumbnailen "22?" bærer mysteriet)
+2. 14 Days in Total Darkness ← Test & Compare
 3. Day 9 in the Cave, We Found a Mark That Wasn't Ours
 
 **Anbefaling:** Titel 1 som hovedtitel, titel 2 i Test & Compare. Titel 1 siger, hvor du er; thumbnailen "22?" stiller spørgsmålet. De gentager ikke hinanden.
