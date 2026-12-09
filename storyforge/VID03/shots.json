@@ -1,0 +1,632 @@
+[
+ {
+  "n": 1,
+  "ch": 0,
+  "anchor": "If the power",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Close-up of a hand hesitating on a closed fridge door in a dark sweltering kitchen, beads of condensation on the door, a dead digital clock showing blank. Only his hands are visible, no other people.",
+  "chars": false
+ },
+ {
+  "n": 2,
+  "ch": 0,
+  "anchor": "In a city without power",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Wide aerial view of a huge American city completely dark under an orange heat haze, only a few car headlights, no lit windows anywhere. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 3,
+  "ch": 0,
+  "anchor": "This is thirty days",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Wide shot of the old seven-storey brick apartment building around an inner courtyard, fire escapes, window air conditioners, a water tower on the roof, every window black, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt small on a sixth-floor balcony. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 4,
+  "ch": 0,
+  "anchor": "Every night at nine",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Medium shot of the single warm lamp-lit window on the fifth floor across the courtyard, a lamp and an empty wooden chair visible inside, everything else pitch black. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 5,
+  "ch": 1,
+  "anchor": "It starts on the hottest",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Golden-hour exterior of the old seven-storey brick apartment building around an inner courtyard, fire escapes, window air conditioners, a water tower on the roof, heat shimmer rising from the courtyard, every air conditioner dripping, people fanning themselves on balconies.",
+  "chars": false
+ },
+ {
+  "n": 6,
+  "ch": 1,
+  "anchor": "Then the hum stops",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Interior of a small apartment at dusk, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt on the couch looking up as the ceiling fan slows to a stop and the TV goes black. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 7,
+  "ch": 1,
+  "anchor": "Across the courtyard",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Wide shot of the courtyard at the exact moment every window goes dark at once, last light fading on the bricks. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 8,
+  "ch": 1,
+  "anchor": "Your phone still works",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of a phone screen glow lighting the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt's face in the dark, a news alert about substation failures, battery icon at sixty percent (icon only, no readable words). He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 9,
+  "ch": 2,
+  "anchor": "What you do in the next",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Neighbors on many balconies holding up glowing phones filming the dark city, seen from the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt's balcony.",
+  "chars": false
+ },
+ {
+  "n": 10,
+  "ch": 2,
+  "anchor": "You go to the bathroom",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt in a dark bathroom lit by a flashlight held in his teeth, turning on the bathtub tap, water gushing. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 11,
+  "ch": 2,
+  "anchor": "In most cities",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Clean stylized cutaway cross-section of a seven-storey apartment building: water rising from the street main to about the sixth floor, an electric booster pump in the basement shown dead and dark, upper pipes empty. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 12,
+  "ch": 2,
+  "anchor": "So you plug the bathtub",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Kitchen floor covered with every pot, bottle and bucket being filled, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt rushing between sink and floor. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 13,
+  "ch": 2,
+  "anchor": "the tap coughs",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Extreme close-up of a kitchen tap spitting a last splash of air and water, then dry. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 14,
+  "ch": 2,
+  "anchor": "Forty gallons in the tub",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Overhead view of a full bathtub of still water lit by a flashlight, rows of filled bottles beside it on the tile floor. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 15,
+  "ch": 2,
+  "anchor": "That number on the floor",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt sitting on the bathroom floor with his back to the full tub, staring at it, flashlight beside him. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 16,
+  "ch": 3,
+  "anchor": "By midnight",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt lying on the floor of a stifling apartment, sweat-soaked, window open, no breeze, a dead fan beside him. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 17,
+  "ch": 3,
+  "anchor": "You take stock",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Top-down flat-lay on a kitchen table lit by a flashlight: four cans of beans, two cans of tuna, a bag of rice, half a jar of peanut butter, crackers, coffee, a small camping stove with two gas canisters, a radio and six batteries. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 18,
+  "ch": 3,
+  "anchor": "The gas is the problem",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of a small blue camping stove flame under a dented pot of water, two small gas canisters beside it. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 19,
+  "ch": 3,
+  "anchor": "The freezer you don't touch",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. A closed freezer door with a strip of duct tape across it and a hand-drawn X, condensation on the handle. Only his hands are visible, no other people.",
+  "chars": false
+ },
+ {
+  "n": 20,
+  "ch": 3,
+  "anchor": "Then you tear",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt taping crinkled aluminum foil over the inside of the west windows, shiny side facing out, blinding sun glare behind it. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 21,
+  "ch": 3,
+  "anchor": "And at the kitchen table",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt at the kitchen table writing on a small notepad by flashlight, a full water jug in front of him (no readable text). He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 22,
+  "ch": 3,
+  "anchor": "At nine o'clock, you see it",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. View from the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt's window across the dark courtyard: the single warm lamp-lit window on the fifth floor across the courtyard glowing steady and electric. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 23,
+  "ch": 3,
+  "anchor": "Not a candle",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Closer view into the single warm lamp-lit window on the fifth floor across the courtyard: a warm fabric lampshade, a curtain half drawn, the room beyond in shadow. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 24,
+  "ch": 4,
+  "anchor": "On the second day",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. A cell tower on a rooftop against a white hot sky, its small status light blinking out. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 25,
+  "ch": 4,
+  "anchor": "Your phone shows one bar",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of a phone with zero signal bars and a red failed-message icon (no readable text). No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 26,
+  "ch": 4,
+  "anchor": "So you stop calling",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of thumbs typing a short text message on a phone, screen glow in the dark. Only his hands are visible, no other people.",
+  "chars": false
+ },
+ {
+  "n": 27,
+  "ch": 4,
+  "anchor": "once a day, at dawn",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Pale dawn, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt holding a phone up at an open window, the city skyline silent and grey. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 28,
+  "ch": 4,
+  "anchor": "Delivered",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Extreme close-up of a phone screen at dawn showing a sent message bubble with a small tick mark under it, soft relief in the light (no readable words). No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 29,
+  "ch": 4,
+  "anchor": "The radio says",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. A battery radio on a windowsill, its tuning dial glowing faintly, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt listening in the dark. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 30,
+  "ch": 4,
+  "anchor": "When power lines get hot",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Stylized illustration of high-voltage power lines sagging low in brutal heat into overgrown green trees, a bright blue spark where they touch. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 31,
+  "ch": 4,
+  "anchor": "Not that long ago",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. A dim control room with glowing monitors, one alarm panel dark, an operator unaware, a map of a power grid on the wall.",
+  "chars": false
+ },
+ {
+  "n": 32,
+  "ch": 4,
+  "anchor": "You open the freezer exactly once",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt sitting on the kitchen floor eating melting ice cream straight from the tub with a spoon, freezer door open, cold fog spilling out. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 33,
+  "ch": 4,
+  "anchor": "At nine o'clock, the window",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt at his window holding a wristwatch up, watching the single warm lamp-lit window on the fifth floor across the courtyard across the courtyard. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 34,
+  "ch": 5,
+  "anchor": "On the fourth day",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Early morning city street, corner shop with plywood over the windows, its owner sitting in the doorway with a baseball bat across his knees.",
+  "chars": false
+ },
+ {
+  "n": 35,
+  "ch": 5,
+  "anchor": "Nobody has cash",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Close-up of a dead ATM screen and a dead card reader, a small hand-written cash only sign taped above (sign blurred, unreadable). Only his hands are visible, no other people.",
+  "chars": false
+ },
+ {
+  "n": 36,
+  "ch": 5,
+  "anchor": "On a wall",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Black spray paint on a brick wall showing a crude water drop and a dollar sign, hard sun, a few people passing with empty jugs.",
+  "chars": false
+ },
+ {
+  "n": 37,
+  "ch": 5,
+  "anchor": "At the gas station",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. A long line of parked cars at a gas station with dark pumps, drivers standing beside their cars in the heat.",
+  "chars": false
+ },
+ {
+  "n": 38,
+  "ch": 5,
+  "anchor": "That's what changes",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. A tense street scene: neighbors arguing over a water jug, others watching from doorways, a shift in faces from waiting to fear.",
+  "chars": false
+ },
+ {
+  "n": 39,
+  "ch": 5,
+  "anchor": "On your way back",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. A kind middle-aged woman outside a building handing out ice pops from a cooler to children, not looking up.",
+  "chars": true
+ },
+ {
+  "n": 40,
+  "ch": 5,
+  "anchor": "On your landing",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Same composition as the stairwell reference: the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt in his half-open door, facing Dev, a tired South Asian man in his late thirties with a short beard, in a beige short-sleeved shirt holding an empty water jug, pleading, Dev's two small children, a boy about six and a girl about four peeking from their doorway.",
+  "chars": true
+ },
+ {
+  "n": 41,
+  "ch": 5,
+  "anchor": "Behind your door",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of the full bathtub of water behind a closed bathroom door, a sliver of light under the door. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 42,
+  "ch": 5,
+  "anchor": "That night",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. The landing seen from the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt's peephole: Dev, a tired South Asian man in his late thirties with a short beard, in a beige short-sleeved shirt nailing a board across his own apartment door by candlelight.",
+  "chars": true
+ },
+ {
+  "n": 43,
+  "ch": 5,
+  "anchor": "The curtain that has always",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the single warm lamp-lit window on the fifth floor across the courtyard now with the curtain pulled fully open, the empty room and lamp clearly visible. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 44,
+  "ch": 6,
+  "anchor": "By the seventh day",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Inside the apartment, heat visible as shimmer, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt lying motionless on the floor, curtains glowing white with sun. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 45,
+  "ch": 6,
+  "anchor": "You cool down",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. A wet bedsheet hanging in an open window, a faint breeze moving it, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt with his feet in a bowl of water and a wet cloth on his neck. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 46,
+  "ch": 6,
+  "anchor": "Mrs. Ruiz",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt lying on the floor staring up at the ceiling, listening, a water stain above him, silence. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 47,
+  "ch": 6,
+  "anchor": "One summer in Chicago",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Muted, respectful illustration of a 1990s Chicago brick street in a heat wave, closed windows, an empty folding chair, an ambulance in the distance. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 48,
+  "ch": 6,
+  "anchor": "It's after dark",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt with his hand on his own door handle in the dark hallway, hesitating, flashlight in the other hand. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 49,
+  "ch": 6,
+  "anchor": "She's sitting in the dark",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Mrs. Ruiz, a frail Latina woman of about eighty with white hair in a bun, in a burgundy wool cardigan sitting in an armchair in a dark locked apartment, flashlight beam finding her, flushed face, confused eyes.",
+  "chars": true
+ },
+ {
+  "n": 50,
+  "ch": 6,
+  "anchor": "You get her down",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Mrs. Ruiz, a frail Latina woman of about eighty with white hair in a bun, in a burgundy wool cardigan lying on cool kitchen tiles, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt kneeling beside her pressing wet cloths to her neck and fanning her hard with a piece of cardboard.",
+  "chars": true
+ },
+ {
+  "n": 51,
+  "ch": 6,
+  "anchor": "You give her water",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt's hand holding a cup of water to Mrs. Ruiz, a frail Latina woman of about eighty with white hair in a bun, in a burgundy wool cardigan's lips.",
+  "chars": true
+ },
+ {
+  "n": 52,
+  "ch": 6,
+  "anchor": "When she can talk again",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Mrs. Ruiz, a frail Latina woman of about eighty with white hair in a bun, in a burgundy wool cardigan sitting up wrapped in a damp towel, looking out the window at the single warm lamp-lit window on the fifth floor across the courtyard, her face lit faintly by it.",
+  "chars": true
+ },
+ {
+  "n": 53,
+  "ch": 7,
+  "anchor": "On day twelve",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Residents gathered around a portable generator in the courtyard like a campfire, phones charging on a power strip, a small fan, a cooler.",
+  "chars": false
+ },
+ {
+  "n": 54,
+  "ch": 7,
+  "anchor": "That night, to keep it",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. A man dragging the generator into a dark stairwell and shutting the door, exhaust smoke curling.",
+  "chars": false
+ },
+ {
+  "n": 55,
+  "ch": 7,
+  "anchor": "A generator breathes out",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. A stairwell slowly filling with faint invisible-looking grey haze, the generator running at the bottom, eerie stillness. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 56,
+  "ch": 7,
+  "anchor": "You run down",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt with a wet cloth over his face kicking open a stairwell door, flashlight beam cutting through haze. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 57,
+  "ch": 7,
+  "anchor": "Then you see who's",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Dev's two small children, a boy about six and a girl about four slumped drowsy on the landing, the little boy's eyes half closed.",
+  "chars": true
+ },
+ {
+  "n": 58,
+  "ch": 7,
+  "anchor": "You get them out",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt kneeling in the courtyard holding Dev's two small children, a boy about six and a girl about four who are crying, fresh night air, other residents rushing over.",
+  "chars": true
+ },
+ {
+  "n": 59,
+  "ch": 7,
+  "anchor": "The generator goes back outside",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. The generator chained to a pipe in the middle of the courtyard far from all windows, exhaust pointed away. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 60,
+  "ch": 7,
+  "anchor": "And that night, you knock",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt at Dev, a tired South Asian man in his late thirties with a short beard, in a beige short-sleeved shirt's boarded door holding out two water bottles, Dev looking at the bottles and then at him, understanding.",
+  "chars": true
+ },
+ {
+  "n": 61,
+  "ch": 7,
+  "anchor": "Tonight there's a chair",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the single warm lamp-lit window on the fifth floor across the courtyard with a wooden chair now turned to face the viewer's building, empty, the lamp beside it. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 62,
+  "ch": 8,
+  "anchor": "On day sixteen",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt sitting on stairwell steps holding his head, dizzy, an empty cup rolled beside him. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 63,
+  "ch": 8,
+  "anchor": "That's the mistake",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Close-up of the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt drinking a full glass of water slowly, eyes closed. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 64,
+  "ch": 8,
+  "anchor": "So you sit on the floor",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. A handwritten tally of gallons on a kitchen wall in marker, numbers falling, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt looking at it (numbers stylized, not readable). He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 65,
+  "ch": 8,
+  "anchor": "The tank on the back",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt lifting the porcelain lid off a toilet tank in an empty apartment, clear water inside, a pot ready. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 66,
+  "ch": 8,
+  "anchor": "Then you look at the sky",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. From a balcony: a flat white hot sky with a thin dark storm line on the western horizon. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 67,
+  "ch": 8,
+  "anchor": "So you build",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt tying a shower curtain across a balcony railing as a sloped funnel into a bucket, pots lined up under a drainpipe. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 68,
+  "ch": 8,
+  "anchor": "A clean bedsheet",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Close-up of a clean bedsheet stretched over a big bucket as a filter, tied with string. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 69,
+  "ch": 8,
+  "anchor": "At nine o'clock, the window comes on",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the single warm lamp-lit window on the fifth floor across the courtyard flickering, dimmer and more yellow than before. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 70,
+  "ch": 9,
+  "anchor": "On day nineteen",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Overhead view of the bathtub almost empty, a thin layer of water at the bottom. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 71,
+  "ch": 9,
+  "anchor": "A can with a bulging lid",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Brutal heat wave daylight, washed-out pale yellow and white glare, hard shadows. Close-up of a dented food can with a visibly swollen domed lid being dropped into a trash bag. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 72,
+  "ch": 9,
+  "anchor": "Then, after dark",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. A sickly green storm sky rolling over the rooftops, lightning in the distance, laundry whipping on lines. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 73,
+  "ch": 9,
+  "anchor": "The storm comes in sideways",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Heavy sideways rain, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt drenched on the balcony as the shower curtain funnel roars water into the bucket, Mrs. Ruiz, a frail Latina woman of about eighty with white hair in a bun, in a burgundy wool cardigan in the doorway handing out empty pots.",
+  "chars": true
+ },
+ {
+  "n": 74,
+  "ch": 9,
+  "anchor": "You strain it",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. A pot of rainwater boiling on the small camping stove, steam rising, rain on the window behind. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 75,
+  "ch": 9,
+  "anchor": "You stand in the rain",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt standing in the rain on the balcony, face up, eyes closed, shivering, relief. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 76,
+  "ch": 9,
+  "anchor": "At nine o'clock, across",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Rain-streaked view across the courtyard: the fifth-floor window completely dark for the first time, all windows black. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 77,
+  "ch": 10,
+  "anchor": "For six nights",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Wide shot of the dark courtyard, every window black, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt watching from his window. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 78,
+  "ch": 10,
+  "anchor": "Then, on day twenty five",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the single warm lamp-lit window on the fifth floor across the courtyard glowing weak, yellow and failing. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 79,
+  "ch": 10,
+  "anchor": "The fifth floor is quiet",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt pushing open an unlocked apartment door, flashlight beam revealing dust on every surface. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 80,
+  "ch": 10,
+  "anchor": "The lamp stands",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Inside the empty fifth-floor apartment: the lamp by the window next to the wooden chair, dust in the flashlight beam. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 81,
+  "ch": 10,
+  "anchor": "You follow its cord",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up following a lamp cord across a dusty floor to a small plug-in timer and a camping battery pack, a small solar panel taped to the window glass. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 82,
+  "ch": 10,
+  "anchor": "Under the battery",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of a folded handwritten note under the battery pack, shaky handwriting, flashlight on it (handwriting illegible). Only his hands are visible, no other people.",
+  "chars": false
+ },
+ {
+  "n": 83,
+  "ch": 10,
+  "anchor": "You bring her the note",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Mrs. Ruiz, a frail Latina woman of about eighty with white hair in a bun, in a burgundy wool cardigan holding the note in both hands by candlelight, eyes wet, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt beside her.",
+  "chars": true
+ },
+ {
+  "n": 84,
+  "ch": 10,
+  "anchor": "You don't tell her",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Close-up of a small paper receipt inside a cardboard box in the empty apartment, flashlight beam on it (text unreadable). No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 85,
+  "ch": 11,
+  "anchor": "On day thirty",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. The kitchen in darkness, then the fridge light flickering on, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt turning toward it. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 86,
+  "ch": 11,
+  "anchor": "Then every window",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Wide shot of the old seven-storey brick apartment building around an inner courtyard, fire escapes, window air conditioners, a water tower on the roof with every window suddenly lit, people cheering on balconies, Dev's two small children, a boy about six and a girl about four banging pots.",
+  "chars": true
+ },
+ {
+  "n": 87,
+  "ch": 11,
+  "anchor": "Fourteen gallons",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. The bathtub with a little water left, the plug still in, the narrator, a man in his early thirties with dark curly hair and stubble, in a sweat-darkened grey t-shirt's hand resting on the tub edge. He is alone, no other people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 88,
+  "ch": 11,
+  "anchor": "At nine o'clock, every window",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. The courtyard fully lit, every window bright except one dark window on the fifth floor. No people in the scene.",
+  "chars": false
+ },
+ {
+  "n": 89,
+  "ch": 11,
+  "anchor": "And above you",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. Looking up from the courtyard: on the seventh floor, the same lamp now glowing in Mrs. Ruiz, a frail Latina woman of about eighty with white hair in a bun, in a burgundy wool cardigan's window, her silhouette beside it.",
+  "chars": true
+ },
+ {
+  "n": 90,
+  "ch": 11,
+  "anchor": "Then off",
+  "prompt": "Single frame, not a grid, not a storyboard. Same characters, building and art style as the reference images, but do not copy their exact composition. Mature 2D animated illustration, cinematic, clean hand-drawn lines, flat painted shading, limited palette, deep shadows, realistic proportions, restrained expressions, no text, no captions, no watermark. Night during a total blackout, deep blue-black tones. No electric lights or lamps are on anywhere unless the scene names them; light only from a flashlight, candle or moonlight. The seventh-floor window going dark, the lit building below, a quiet still night sky. No people in the scene.",
+  "chars": false
+ }
+]
