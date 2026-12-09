@@ -1,7 +1,8 @@
 # VID-01 · YouTube-upload, AI-stemme-versionen (kopiér felt for felt)
 
 ## Titel (vælg én, test to i Test & Compare)
-1. 13 of Us Stayed Behind in Antarctica. On Day 200, the Radio Said 14.
+1. **Trapped in Antarctica for 240 Days** ← hovedtitel (skiftet 9/12; thumbnailen "14?" bærer mysteriet)
+2. Antarctica Survival: 240 Days Cut Off ← Test & Compare
 2. 240 Days Cut Off in Antarctica. Then There Were 14 Pairs of Boots.
 3. Something Pulled the Rope Back (Antarctica, 240 Days)
 
