@@ -57,9 +57,18 @@ Day 4. Dev asks for water. You have a bathtub full of it. What do you say? 👇
 - Kort: ved Day 7 (cirka 6:50) → VID-02
 - Test & Compare: titel 1 + 2, thumbnail A + B
 
-## Shorts (klippes fra hovedvideoen)
-| Dato | Klip | Titel (≤ 40 tegn) |
+## Shorts (klippet 11/12, alle kl. 17 på YouTube, TikTok og Reels)
+| Dato | Fil | Titel (≤ 40 tegn) |
 |---|---|---|
-| 11/1 | Hour 1: vand i badekarret | Do This in the First 40 Minutes |
-| 14/1 | Day 4: "No. Sorry." | He Asked for Water. You Lied. |
-| 18/1 | Day 12: generatoren | The Generator That Almost Killed Them |
+| ons 16/12 | VID03_short_1_fridge.mp4 (34 s) | Don't Open the Fridge in a Blackout |
+| tors 17/12 | VID03_short_2_forty_minutes.mp4 (57 s) | Do This in the First 40 Minutes |
+| fre 18/12 | VID03_short_3_you_lied.mp4 (53 s) | He Asked for Water. You Lied. |
+| lør 19/12 | VID03_short_4_generator.mp4 (52 s) | The Generator That Almost Killed Them |
+
+Fast tekst (YouTube-beskrivelse; på Instagram skift "on YouTube ▶" til "on YouTube, link in bio"):
+```
+Full story: "30 Days Without Power" on YouTube ▶
+Would you have survived? 👇
+#shorts #blackout #survival #whatif #storytime
+```
+Relateret video: VID-03. AI-mærkning: ja.
