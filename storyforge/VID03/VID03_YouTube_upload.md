@@ -72,3 +72,10 @@ Would you have survived? 👇
 #shorts #blackout #survival #whatif #storytime
 ```
 Relateret video: VID-03. AI-mærkning: ja.
+
+### Shorts-beskrivelser (klar til kopi)
+**1 Fridge (16/12):** Your fridge has four hours. After that, it's just a warm box. 🧊 / Full story: "30 Days Without Power" on YouTube ▶ / Would you open it? 👇 / #shorts #blackout #poweroutage #heatwave #survival #whatif
+**2 Forty minutes (17/12):** The tap still works. In forty minutes it won't. 🚰 / Full story: "30 Days Without Power" on YouTube ▶ / What would you fill first? 👇 / #shorts #blackout #survivaltips #emergencyprep #prepping #whatif
+**3 You lied (18/12):** He asked for water. You had a bathtub full of it. 💧 / Full story: "30 Days Without Power" on YouTube ▶ / Would you have lied? 👇 / #shorts #blackout #moraldilemma #survival #storytime #whatif
+**4 Generator (19/12):** No color. No smell. It kills more people than the storm. ⚠️ / Full story: "30 Days Without Power" on YouTube ▶ / Did you know this? 👇 / #shorts #carbonmonoxide #generator #poweroutage #survival #safety
+Tags (alle 4): blackout, power outage, 30 days without power, heat wave, survival story, what if, survival tips, emergency preparedness, grid down, what happens next
